@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="東西線・東葉高速線沿線を中心とした人材紹介サービス、沿線キャリア。企業と求職者を丁寧につなぎます。">
+<title>法人のお客様へ｜沿線キャリア</title>
+<link rel="icon" href="https://ensen-career.jp/logo.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@700;800;900&family=Noto+Sans+JP:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#009bbf;--deep:#007b98;--navy:#183344;--orange:#f15a22;--orange-dark:#b83d12;--yellow:#ffd400;--green:#3d9254;--ink:#193344;--muted:#526776;--line:#dfe8eb;--soft:#f3f8fa;--white:#fff;--max:1160px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.85 "Noto Sans JP",sans-serif}
+button,input,select,textarea{font:inherit}button,a{ -webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+:focus-visible{outline:3px solid #f5a800;outline-offset:4px}
+[hidden]{display:none!important}
+.shell{width:min(var(--max),calc(100% - 64px));margin-inline:auto}
+header{height:78px;position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+.header-inner{height:100%;display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:10px;flex-shrink:0;line-height:1.1}.brand img{width:84px;height:67px;object-fit:contain}
+.brand-fallback{display:flex;align-items:center;gap:9px}.brand-mark{width:38px;height:38px;position:relative;display:grid;place-items:center;border-radius:12px;background:var(--blue);color:white;font-family:Outfit,sans-serif;font-size:31px;font-weight:700}.brand-mark:after{content:"";position:absolute;width:9px;height:9px;right:3px;bottom:3px;background:var(--yellow);border-radius:50%}.brand-name{font-size:20px;font-weight:900;font-family:"M PLUS 1p",sans-serif;letter-spacing:-.06em}.brand-name small{font:600 9px/1.2 Outfit,sans-serif;letter-spacing:.15em;display:block;margin-top:4px}
+.header-label{font-size:12px;color:var(--muted);border-left:1px solid var(--line);padding-left:14px;white-space:nowrap}
+nav{display:flex;align-items:center;gap:24px;margin-left:auto;font-size:14px;font-weight:700;white-space:nowrap}
+nav a:hover,.text-link:hover{color:var(--deep)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:13px 24px;background:var(--orange);border:1px solid var(--orange);color:#fff;border-radius:9px;font-weight:800;line-height:1.45;transition:background .2s,transform .2s,box-shadow .2s;text-align:center}
+.btn:hover{background:var(--orange-dark);border-color:var(--orange-dark);transform:translateY(-2px);box-shadow:0 8px 22px #8c35091b}.btn-blue{background:var(--deep);border-color:var(--deep)}.btn-blue:hover{background:var(--navy);border-color:var(--navy)}.btn-outline{background:white;color:var(--navy);border:1px solid #b9cbd3}.btn-outline:hover{background:var(--soft);color:var(--deep);border-color:var(--deep)}.btn-small{min-height:42px;font-size:14px;padding:10px 17px}.btn:disabled{cursor:not-allowed;opacity:.5;transform:none;box-shadow:none}
+.menu-toggle{display:none;border:0;background:transparent;font-size:26px;color:var(--navy);padding:6px 10px;margin-left:auto}
+.hero{background:linear-gradient(125deg,#f5fafb 0%,#fff 72%);overflow:hidden;padding:62px 0 35px}.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:50px;min-height:410px}.hero-copy{position:relative;z-index:1}.eyebrow{display:flex;align-items:center;gap:10px;font:700 13px/1.45 Outfit,sans-serif;letter-spacing:.12em;color:var(--deep);margin:0 0 18px}.eyebrow:before{content:"";height:3px;width:30px;background:var(--orange);border-radius:9px}.hero h1{font:900 clamp(42px,5.5vw,74px)/1.22 "M PLUS 1p",sans-serif;letter-spacing:-.075em;margin:0 0 22px}.hero h1 em{font-style:normal;color:var(--deep)}.hero-copy .lead{font-size:17px;line-height:1.95;margin:0 0 26px;color:var(--muted);max-width:480px}.hero-label{font-size:14px;font-weight:700;display:inline-flex;align-items:center;gap:8px;margin:0 0 15px;color:var(--navy)}.route-dot{display:inline-block;border-radius:50%;width:12px;height:12px;flex:none;background:#fff;border:3px solid var(--blue);box-shadow:0 0 0 2px white}.route-dot.green{border-color:var(--green)}
+.hero-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}.hero-visual{position:relative;padding:0 0 35px 0}.hero-photo{height:410px;width:100%;object-fit:cover;border-radius:16px;object-position:center 52%;box-shadow:0 24px 55px #1933441a}.photo-overlay{display:flex;align-items:center;gap:15px;background:#fff;padding:15px 18px;border-radius:9px;position:absolute;bottom:8px;left:-22px;max-width:92%;box-shadow:0 10px 34px #17384c25;border-left:5px solid var(--blue)}.photo-overlay strong{font-weight:800;font-size:16px;line-height:1.6;display:block}.photo-overlay small{color:var(--muted);font:600 12px/1.4 Outfit,sans-serif;letter-spacing:.08em}
+.route-strip{display:flex;align-items:center;gap:10px;margin-top:23px;color:var(--muted);font-size:12px;white-space:nowrap}.rail{display:flex;align-items:center;gap:0;flex:1;height:12px;background:linear-gradient(to right,var(--blue) 0 70%,var(--green) 70%);height:5px;border-radius:8px;position:relative;margin:0 6px}.rail i{width:12px;height:12px;border:3px solid var(--blue);background:white;border-radius:50%;position:absolute;top:50%;transform:translate(-50%,-50%)}.rail i:nth-child(1){left:0}.rail i:nth-child(2){left:23%}.rail i:nth-child(3){left:46%}.rail i:nth-child(4){left:70%;border-color:var(--green)}.rail i:nth-child(5){left:100%;border-color:var(--green)}
+section{padding:88px 0}.section-kicker{font:700 13px/1.4 Outfit,sans-serif;letter-spacing:.13em;color:var(--deep);margin-bottom:12px;display:block}.heading{font:900 clamp(27px,3.5vw,43px)/1.42 "M PLUS 1p",sans-serif;letter-spacing:-.045em;margin:0 0 15px}.intro{color:var(--muted);max-width:740px;margin:0 0 30px}.subhead{font:800 22px/1.5 "M PLUS 1p",sans-serif;margin:0 0 12px}
+.finder{background:white;padding:74px 0}.finder-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:stretch}.finder-panel,.recommendation{border:1px solid var(--line);border-radius:15px;padding:30px;background:white}.panel-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}.panel-top strong{font-size:17px}.panel-top small{font-size:13px;color:var(--muted)}.options{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{position:relative;display:flex;align-items:center;gap:10px;min-height:68px;padding:15px 14px;border:1.5px solid #d7e2e7;border-radius:10px;cursor:pointer;line-height:1.55;font-weight:600;font-size:15px;transition:background .15s,border .15s}.choice:hover{border-color:var(--blue);background:#f7fcfd}.choice:has(input:checked){border-color:var(--deep);background:#e9f7fa;color:#005f75}.choice input{appearance:none;flex:none;width:19px;height:19px;border:1.5px solid #8aa4b1;border-radius:5px;background:#fff;margin:0;display:grid;place-content:center}.choice input:checked{border-color:var(--deep);background:var(--deep)}.choice input:checked:after{content:"";width:9px;height:5px;border:solid #fff;border-width:0 0 2px 2px;transform:rotate(-45deg) translateY(-1px)}
+.finder-bottom{display:flex;justify-content:flex-end;margin-top:18px}.text-button{border:0;background:transparent;color:var(--muted);font-size:13px;text-decoration:underline;text-underline-offset:3px}
+.recommendation{background:var(--navy);border-color:var(--navy);color:white;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;min-height:280px}.recommendation:before{content:"";position:absolute;width:160px;height:160px;border:2px solid #ffffff15;border-radius:50%;top:-65px;right:-40px;box-shadow:0 0 0 24px #ffffff06}.rec-label{color:#93d9e9;font-size:12px;font-weight:700;letter-spacing:.09em}.recommendation h3{font-size:26px;line-height:1.4;margin:10px 0 10px;font-family:"M PLUS 1p",sans-serif;font-weight:800}.recommendation p{color:#d6e5eb;font-size:15px;margin:0 0 14px}.rec-list{display:grid;gap:8px;padding:0;margin:0 0 18px;list-style:none}.rec-list li{font-size:14px;line-height:1.6;display:flex;gap:9px;align-items:start}.rec-list li:before{content:"";width:8px;height:8px;margin-top:8px;background:#6bcce1;border-radius:50%;flex:none}.recommendation .btn{align-self:flex-start;margin-top:3px}
+.services{background:var(--soft)}.service-map{border:1px solid var(--line);border-radius:15px;background:#fff;padding:30px 34px 25px}.map-title{display:flex;align-items:center;gap:10px;margin:0 0 26px;font-size:19px;font-weight:800}.line-tag{width:28px;height:28px;border:4px solid var(--blue);background:white;border-radius:50%;display:grid;place-items:center;color:var(--deep);font:700 13px Outfit,sans-serif}
+.map-steps{display:grid;grid-template-columns:repeat(4,1fr);position:relative;gap:20px;margin-bottom:28px}.map-steps:before{content:"";position:absolute;top:14px;left:14px;right:calc(25% - 14px);height:6px;border-radius:9px;background:var(--blue)}.map-step{z-index:1;position:relative}.map-step .stop{display:block;width:34px;height:34px;border:6px solid var(--blue);background:#fff;border-radius:50%;margin-bottom:12px;box-shadow:0 0 0 3px #fff}.map-step strong{font-size:17px;display:block;line-height:1.5;margin-bottom:6px}.map-step p{font-size:14px;color:var(--muted);margin:0;line-height:1.65}.map-branch{display:grid;grid-template-columns:1fr 1fr;gap:14px}.branch-card{border-left:4px solid var(--green);background:#f0f8f3;border-radius:8px;padding:18px 18px 16px}.branch-card.future{border-left:4px dashed #8fa6b4;background:#f5f7f8}.branch-card h4{font-size:16px;margin:0 0 5px}.branch-card p{font-size:14px;margin:0;color:var(--muted);line-height:1.75}.branch-card .text-link{margin-top:10px;display:inline-block;color:var(--deep);font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px}.status{font-size:12px;font-weight:700;background:#fff;color:var(--muted);border:1px solid #cbd6dc;padding:2px 8px;border-radius:4px;margin-left:7px;white-space:nowrap}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}.feature{border-top:4px solid var(--blue);border-radius:11px;background:white;padding:24px;box-shadow:0 5px 20px #243d4b0d;border-inline:1px solid var(--line);border-bottom:1px solid var(--line)}.feature:nth-child(2){border-top-color:var(--orange)}.feature:nth-child(3){border-top-color:var(--green)}.feature-icon{width:44px;height:44px;background:#e5f5f9;border-radius:9px;display:grid;place-content:center;color:var(--deep);font-size:22px;font-weight:800;margin-bottom:15px}.feature:nth-child(2) .feature-icon{background:#fff0e7;color:var(--orange-dark)}.feature:nth-child(3) .feature-icon{background:#eaf6ed;color:#326e41}.feature h3{font-size:20px;font-weight:800;line-height:1.55;margin:0 0 12px}.feature p{font-size:15px;color:var(--muted);margin:0;line-height:1.85}
+.lab{background:#eff8fa}.lab-grid{display:grid;grid-template-columns:1fr .94fr;gap:50px;align-items:center}.lab-copy p{color:var(--muted);margin:0 0 18px}.lab-copy .fine{font-size:13px;line-height:1.8;margin-top:16px}.lab-visual{background:white;border-radius:16px;border:1px solid #d5e7ec;padding:24px;box-shadow:0 12px 36px #204a5810}.lab-head{display:flex;align-items:center;gap:12px;font-weight:800;margin-bottom:20px;border-bottom:1px solid var(--line);padding-bottom:17px}.lab-head small{display:block;color:var(--muted);font:600 11px Outfit,sans-serif;letter-spacing:.1em}.lab-symbol{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--blue);color:white;font-size:25px}.quad{display:grid;grid-template-columns:1fr 1fr;gap:10px}.quad-item{padding:15px;background:#f0f9fb;border-radius:9px;min-height:92px;border:1px solid #e1edf0}.quad-item:nth-child(2){background:#fff4eb;border-color:#f5e4d4}.quad-item:nth-child(3){background:#fdf9e6;border-color:#f1e9bf}.quad-item:nth-child(4){background:#edf7ef;border-color:#dbeadd}.quad-item span{display:block;font:700 11px Outfit,sans-serif;letter-spacing:.1em;color:var(--muted);margin-bottom:6px}.quad-item strong{font-size:16px}.lab-foot{font-size:13px;color:var(--muted);margin:16px 0 0;line-height:1.65}
+.commute{padding:80px 0}.commute-grid{display:grid;grid-template-columns:1fr 1.07fr;gap:40px;align-items:center}.controls{display:flex;flex-direction:column;gap:18px}.control-label{display:flex;justify-content:space-between;gap:12px;align-items:center;font-weight:700;margin-bottom:7px}.control-label output{font:700 24px Outfit,sans-serif;color:var(--deep)}.control-label output small{font:500 13px "Noto Sans JP",sans-serif}.controls input[type=range]{width:100%;accent-color:var(--deep);height:24px;margin:0;cursor:pointer}.range-hint{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}.time-panel{border-radius:15px;background:var(--navy);color:#fff;padding:34px;min-height:300px;display:flex;flex-direction:column;justify-content:center}.time-panel .caption{font-size:15px;color:#c9dfe7;font-weight:700}.big-time{font:700 clamp(55px,8vw,92px)/1.1 Outfit,sans-serif;letter-spacing:-.05em;color:#fff;display:flex;align-items:baseline;gap:8px;margin:13px 0}.big-time small{font:700 18px "Noto Sans JP",sans-serif;color:#b7e4ec}.time-bars{display:grid;gap:12px;margin:14px 0 16px}.time-bar{display:grid;grid-template-columns:5em 1fr 4em;align-items:center;gap:10px;font-size:12px;color:#ddedf2}.track{background:#ffffff1c;height:11px;border-radius:6px;overflow:hidden}.bar-fill{height:100%;background:#9eafb8;border-radius:6px;transition:width .3s}.bar-fill.after{background:#52c0d7}.time-panel .fine{font-size:12px;color:#c1d7e0;margin:0;line-height:1.65}
+.area{background:#fff;padding:55px 0}.area-card{border-radius:14px;border:1px solid var(--line);background:#fbfdfe;display:grid;grid-template-columns:1fr 1.1fr;gap:35px;padding:30px;align-items:center}.area-card p{margin:0;color:var(--muted);font-size:15px}.area-card .subhead{margin-bottom:8px}.area-route{display:grid;gap:15px}.area-line{display:flex;align-items:center;gap:14px;font-size:14px;font-weight:700;line-height:1.4}.area-line span:last-child{font-weight:400;color:var(--muted);font-size:13px}.line-badge{border:5px solid var(--blue);color:var(--deep);border-radius:50%;width:38px;height:38px;display:grid;place-items:center;flex:none;font:700 15px Outfit,sans-serif}.line-badge.ty{border-color:var(--green);color:var(--green)}
+.process{background:var(--soft)}.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:30px}.flow-item{position:relative;border:1px solid var(--line);background:#fff;border-radius:10px;padding:20px 16px;min-height:164px}.flow-item:not(:last-child):after{content:"";width:17px;height:2px;right:-17px;top:32px;position:absolute;background:#b5cbd2}.step-number{font:700 13px Outfit,sans-serif;letter-spacing:.09em;color:var(--deep);display:block;margin-bottom:13px}.flow-item strong{display:block;font-size:17px;margin:0 0 7px;line-height:1.5}.flow-item p{font-size:14px;color:var(--muted);line-height:1.65;margin:0}
+.faq{padding:72px 0}.faq-list{max-width:900px;margin-top:26px}.faq-list details{border-bottom:1px solid var(--line);padding:18px 2px}.faq-list details:first-child{border-top:1px solid var(--line)}.faq-list summary{cursor:pointer;list-style:none;display:flex;align-items:start;gap:12px;font-weight:700}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary:before{content:"Q";font:700 21px Outfit,sans-serif;color:var(--deep)}.faq-list summary:after{content:"+";margin-left:auto;font:500 24px/1 Outfit,sans-serif;color:var(--deep)}.faq-list details[open] summary:after{content:"−"}.faq-list details p{margin:12px 0 0 28px;color:var(--muted);font-size:15px}
+.contact{padding:75px 0 84px;background:#eaf5f8}.contact-grid{display:grid;grid-template-columns:.78fr 1.22fr;gap:40px;align-items:start}.contact-copy{position:sticky;top:105px}.contact-copy p{color:var(--muted);margin:0 0 20px}.contact-note{border-top:1px solid #c7dce4;padding-top:18px;font-size:14px}.contact-form{padding:28px;background:#fff;border:1px solid #d8e6ea;border-radius:14px;box-shadow:0 12px 35px #18334408}.form-notice{padding:12px 14px;background:#fff7e6;border-left:3px solid #df9a15;border-radius:5px;color:#744b0c;font-size:13px;margin:0 0 22px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px 16px}.field{display:grid;gap:6px;font-size:14px;font-weight:700;align-content:start}.field.full{grid-column:1/-1}.field-label{display:flex;gap:8px;align-items:center}.required{background:#ebf5f7;color:var(--deep);font-size:11px;padding:1px 6px;border-radius:4px;font-weight:700}.field input,.field select,.field textarea{border:1px solid #cbd9df;background:#fff;border-radius:6px;width:100%;padding:12px;font-size:15px;line-height:1.5;color:var(--navy);min-width:0}.field textarea{min-height:132px;resize:vertical}.field input::placeholder,.field textarea::placeholder{color:#83929a}.field select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23526776' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center;padding-right:33px}.selected-chips{display:flex;gap:6px;flex-wrap:wrap}.chip{display:inline-block;padding:4px 9px;border-radius:5px;background:#e6f5f8;color:#005e76;font-size:12px;font-weight:700}.checkbox-label{display:flex;gap:10px;align-items:start;font-size:14px;font-weight:400}.checkbox-label input{margin-top:5px;width:17px;height:17px;accent-color:var(--deep);flex:none}.form-actions{margin-top:19px;display:grid;gap:10px;text-align:center}.form-actions small{color:var(--muted);font-size:12px}.review{margin-top:20px;padding:18px;border:1px solid #b9dce8;border-radius:8px;background:#f0f9fb}.review strong{display:block;margin:0 0 6px}.review p{font-size:14px;margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+footer{background:var(--navy);color:white;padding:36px 0 22px}.footer-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.footer-brand{font-family:"M PLUS 1p",sans-serif;font-weight:900;font-size:24px;letter-spacing:-.04em}.footer-grid p{font-size:13px;color:#bfd1da;margin:8px 0}.footer-links{display:flex;align-items:flex-start;justify-content:flex-end;gap:18px 24px;flex-wrap:wrap;font-size:14px}.footer-links a:hover{text-decoration:underline}.footer-bottom{border-top:1px solid #ffffff26;margin-top:25px;padding-top:16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#bdd0da;font-size:12px}
+.mobile-cta{display:none}
+@media(max-width:1050px){nav{gap:14px;font-size:13px}.header-label{display:none}.hero-grid{gap:28px}.hero-photo{height:380px}.hero h1{font-size:clamp(40px,5.8vw,65px)}.shell{width:calc(100% - 48px)}}
+@media(max-width:780px){header{height:66px}.shell{width:calc(100% - 36px)}.header-inner{gap:10px}.brand img{width:74px;height:57px}.brand-name{font-size:18px}.brand-mark{width:33px;height:33px;font-size:26px}.header-inner>.btn{display:none}.menu-toggle{display:block}.header-inner nav{display:none;position:absolute;top:65px;left:0;right:0;background:#fff;padding:18px;box-shadow:0 14px 20px #17384c12;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.header-inner nav.open{display:flex}nav a{padding:12px;font-size:15px}.hero{padding:40px 0 25px}.hero-grid,.finder-layout,.lab-grid,.commute-grid,.area-card,.contact-grid{grid-template-columns:1fr;gap:25px}.hero h1{font-size:clamp(42px,10vw,62px);margin-bottom:18px}.hero-copy .lead{font-size:16px;margin-bottom:22px}.hero-visual{padding-bottom:25px}.hero-photo{height:300px}.photo-overlay{left:8px;bottom:3px;padding:12px 15px}.photo-overlay strong{font-size:14px}.route-strip{margin-top:17px;font-size:11px;gap:5px}.hero-actions .btn{min-height:48px;padding:12px 17px;font-size:14px}.hero-actions{gap:10px}.section-kicker{font-size:12px}section,.finder,.faq,.commute,.contact{padding:53px 0}.heading{font-size:clamp(27px,7vw,37px)}.intro{margin-bottom:24px}.finder-panel,.recommendation{padding:22px}.recommendation{min-height:240px}.options{grid-template-columns:1fr 1fr;gap:8px}.choice{font-size:14px;padding:12px 10px;min-height:70px}.choice input{width:17px;height:17px}.service-map{padding:21px}.map-steps{grid-template-columns:1fr;gap:23px;margin-left:4px}.map-steps:before{width:5px;height:auto;top:14px;bottom:43px;left:14px;right:auto}.map-step{padding-left:48px}.map-step .stop{position:absolute;left:0;top:0;width:33px;height:33px}.map-branch,.quad{grid-template-columns:1fr 1fr;gap:10px}.branch-card{padding:13px}.features-grid{grid-template-columns:1fr;gap:14px;margin-top:22px}.feature{padding:20px;display:grid;grid-template-columns:44px 1fr;column-gap:14px}.feature-icon{grid-row:1/3;margin:0}.feature h3{font-size:18px;margin:0 0 9px}.feature p{grid-column:2}.lab-grid{gap:25px}.lab-visual{padding:19px}.time-panel{padding:24px;min-height:265px}.area-card{padding:22px}.flow{grid-template-columns:1fr;gap:13px}.flow-item{min-height:0;padding:18px 18px 18px 78px}.step-number{position:absolute;left:17px;top:20px}.flow-item:not(:last-child):after{left:36px;top:auto;bottom:-14px;height:14px;width:2px;right:auto}.contact-copy{position:static}.contact-form{padding:20px}.form-grid{grid-template-columns:1fr;gap:15px}.footer-grid{grid-template-columns:1fr;gap:15px}.footer-links{justify-content:flex-start}.mobile-cta{display:flex;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:9px 18px calc(9px + env(safe-area-inset-bottom));z-index:10}.mobile-cta .btn{width:100%;min-height:45px;font-size:15px}body{padding-bottom:66px}}
+@media(max-width:380px){.shell{width:calc(100% - 28px)}.hero-actions .btn{width:100%}.hero-photo{height:240px}.options,.map-branch{grid-template-columns:1fr}.hero h1{font-size:41px}.quad-item{padding:11px}.photo-overlay{max-width:94%}.route-strip{white-space:normal}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* v2｜思想を軸に、ページ全体の視線の流れを調整 */
+.heading{letter-spacing:-.055em}
+.hero{padding:72px 0 28px;background:linear-gradient(115deg,#e9f6fa 0%,#f8fcfd 43%,#fff 43%)}
+.hero-grid{grid-template-columns:1.02fr 1fr;gap:40px;min-height:435px}
+.hero h1{font-size:clamp(46px,5.3vw,76px);line-height:1.19;letter-spacing:-.085em}
+.hero-photo{height:435px;border-radius:5px 30px 5px 5px;box-shadow:14px 14px 0 #009bbf19}
+.hero-visual:after{content:"";position:absolute;width:72px;height:7px;right:0;top:-13px;background:var(--orange)}
+.photo-overlay{border-radius:4px;box-shadow:0 8px 28px #18334424}
+.route-strip{margin-top:31px}
+.philosophy{background:#163547;color:#fff;padding:82px 0 72px;position:relative;overflow:hidden}
+.philosophy:before{content:"";position:absolute;width:380px;height:380px;right:-190px;top:-170px;border:1px solid #ffffff18;border-radius:50%;box-shadow:0 0 0 38px #ffffff08,0 0 0 78px #ffffff05;pointer-events:none}
+.philosophy-main{display:grid;grid-template-columns:1fr 1.04fr;gap:65px;align-items:center}
+.philosophy .section-kicker{color:#79d6e8;letter-spacing:.15em;margin-bottom:12px}
+.philosophy-eyebrow{font-size:14px;color:#c3dbe4;margin:0 0 15px;font-weight:700}
+.philosophy h2{font:900 clamp(38px,5.2vw,70px)/1.27 "M PLUS 1p",sans-serif;letter-spacing:-.075em;margin:0}
+.philosophy h2 em{font-style:normal;color:#ffd400}
+.philosophy-copy{position:relative;padding-left:26px;border-left:3px solid #43b4cd}
+.philosophy-copy p{color:#e3edf2;margin:0 0 14px;font-size:16px;line-height:1.95}
+.philosophy-copy .philosophy-lead{font-weight:800;font-size:20px;line-height:1.65;color:#fff}
+.philosophy-copy p:last-child{margin-bottom:0}
+.principles{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;gap:0;border-top:1px solid #ffffff30;padding-top:30px}
+.principles article{position:relative;padding:0 27px;border-right:1px solid #ffffff2d}
+.principles article:first-child{padding-left:0}
+.principles article:last-child{border-right:0;padding-right:0}
+.principles h3{font:800 22px/1.5 "M PLUS 1p",sans-serif;margin:8px 0 10px}
+.principles p{font-size:15px;color:#d2e3e9;line-height:1.85;margin:0}
+.principle-mark{display:block;width:31px;height:6px;border-radius:1px;background:#46c4e0}
+.mark-orange{background:#ff8558}.mark-green{background:#83cd98}
+.finder{background:#fff;padding:92px 0}
+.finder .heading{font-size:clamp(30px,4vw,48px)}
+.finder-panel{border:2px solid #c3dce5;border-radius:9px;padding:28px;box-shadow:0 8px 25px #0a55600b}
+.recommendation{background:#007b98;border:0;border-radius:9px;box-shadow:0 8px 24px #007b9824}
+.rec-label{color:#fff0a5}
+.recommendation p{color:#e3f7fb}.rec-list li:before{background:#ffd400}
+.choice{border-radius:6px}.choice:has(input:checked){background:#e1f5fb;border-color:#007b98;box-shadow:inset 3px 0 #009bbf}
+.services{background:#eff5f7}
+.service-map{border:0;box-shadow:0 13px 36px #17334410;border-top:5px solid var(--blue);border-radius:7px;padding:32px 34px}
+.map-title{font-size:25px}
+.map-branch{border-top:1px solid var(--line);padding-top:20px;margin-top:10px}
+.branch-card{border-radius:4px}
+.lab{background:#fff5e9;padding:78px 0;position:relative;overflow:hidden}
+.lab .section-kicker{color:var(--orange-dark)}
+.lab .heading{color:var(--navy)}
+.lab-visual{transform:rotate(-1.5deg);box-shadow:10px 10px 0 #f15a221e;border:1px solid #e5dbd0;border-radius:10px}
+.lab-copy .btn{background:var(--navy);border-color:var(--navy)}
+.commute{background:#fff;padding:78px 0}
+.time-panel{border-radius:6px;background:#17384a;border-top:5px solid #ffd400}
+.big-time{color:#fff0a5}
+.area{padding:20px 0 72px}.area-card{border-radius:7px;border-left:5px solid var(--blue);background:#f1f7fa}
+.process{background:#f0f6f8}.flow-item{box-shadow:0 4px 12px #19334408;border-radius:6px}
+.faq{background:white}
+.contact{background:#153648;padding:85px 0;color:white}
+.contact .section-kicker{color:#8bd8e8}.contact .heading{font-size:clamp(32px,4.5vw,52px);color:#fff}
+.contact-copy p{color:#dceaf0}
+.contact-note{border-color:#ffffff31}
+.contact-mini{border:1px solid #ffffff30;border-radius:5px;padding:20px 22px;margin:24px 0;background:#ffffff06}
+.contact-mini strong{font-size:16px;color:#fff}.contact-mini ol{padding-left:23px;margin:12px 0 0;font-size:15px;color:#dceaf0;line-height:2}
+.contact-form{color:var(--navy);border-radius:9px;padding:30px;box-shadow:0 14px 36px #0a202c24}
+.topic-group{border:0;min-inline-size:0;margin:0;padding:0}
+.topic-group legend{font-size:17px;font-weight:800;padding:0}
+.topic-guide{font-size:13px;color:var(--muted);margin:3px 0 11px}
+.topic-options{display:grid;gap:8px}
+.topic-option{display:flex;align-items:center;gap:12px;padding:13px 15px;cursor:pointer;border:1.5px solid #d4e1e6;background:#fff;border-radius:7px;line-height:1.6}
+.topic-option:has(input:checked){background:#eaf7fa;border-color:var(--deep);box-shadow:inset 3px 0 var(--blue)}
+.topic-option input{accent-color:var(--deep);width:18px;height:18px;flex:none;margin:0}
+.topic-option strong{display:block;font-size:15px;font-weight:700}
+.topic-option small{display:block;font-size:13px;color:var(--muted);margin-top:2px}
+.contact-details{border-top:1px solid var(--line);margin-top:25px;padding-top:24px}
+.selected-wrap{margin-top:16px}
+.optional{font-size:11px;font-weight:600;color:#5b6e78;background:#f0f4f5;border-radius:4px;padding:0 6px}
+.field-help{color:var(--muted);font-size:13px;font-weight:400;line-height:1.6}
+.form-actions .btn{min-height:54px}
+footer{background:#0d2635}
+@media(max-width:1050px){.hero-grid{gap:28px}.hero-photo{height:395px}.philosophy-main{gap:35px}.hero h1{font-size:clamp(42px,5.7vw,68px)}}
+@media(max-width:780px){.hero{padding:38px 0 24px;background:linear-gradient(135deg,#eaf7fa,#fff 65%)}.hero-grid{gap:25px;min-height:0}.hero-photo{height:300px;border-radius:5px 20px 5px 5px;box-shadow:8px 8px 0 #009bbf19}.hero h1{font-size:clamp(40px,10vw,62px)}.hero-visual:after{width:50px;height:5px;top:-9px}
+.philosophy{padding:52px 0 45px}.philosophy-main{grid-template-columns:1fr;gap:24px}.philosophy h2{font-size:clamp(40px,10vw,58px)}.philosophy-copy{padding-left:16px}.philosophy-copy .philosophy-lead{font-size:18px}.philosophy-copy p{font-size:15px}
+.principles{grid-template-columns:1fr;margin-top:27px;padding-top:0;border-top:0;gap:0}.principles article,.principles article:first-child,.principles article:last-child{padding:17px 0 16px 43px;border-right:0;border-top:1px solid #ffffff2d}.principle-mark{position:absolute;left:0;top:29px;width:29px}.principles h3{font-size:20px;margin:0 0 6px}.principles p{font-size:14px}
+.finder,.lab,.commute,.contact{padding:53px 0}.finder-panel,.recommendation{padding:22px}.service-map{padding:21px}.map-title{font-size:20px}.lab-visual{transform:none;box-shadow:6px 6px 0 #f15a221e}.area{padding:0 0 52px}.contact-form{padding:20px}.contact-mini{padding:17px}.topic-option{padding:12px}.topic-option strong{font-size:14px}.topic-option small{font-size:12px}}
+@media(max-width:380px){.hero-photo{height:242px}.hero h1{font-size:40px}.philosophy h2{font-size:37px}}
+
+</style>
+</head>
+<body>
+<!-- Designed with Ayami Tagami.
+     やったことがない、は、やらない理由にはならない。 -->
+<header><div class="shell header-inner">
+<a class="brand" href="https://ensen-career.jp/" aria-label="沿線キャリア 総合トップ">
+<img id="brand-logo" src="https://ensen-career.jp/logo.png" alt="沿線キャリア" onerror="this.hidden=true;document.getElementById('brand-fallback').hidden=false">
+<span id="brand-fallback" class="brand-fallback" hidden><span class="brand-mark">e</span><span class="brand-name">沿線キャリア<small>ENSEN CAREER</small></span></span></a>
+<span class="header-label">法人のお客様</span>
+<button class="menu-toggle" type="button" aria-label="メニューを開く" aria-controls="menu" aria-expanded="false">☰</button>
+<nav id="menu" aria-label="法人向けナビゲーション"><a href="#philosophy">私たちの考え方</a><a href="#route">採用課題から探す</a><a href="#service">サービス</a><a href="#flow">ご利用の流れ</a></nav>
+<a class="btn btn-small" href="#contact">採用について相談する</a>
+</div></header>
+<main>
+<div class="hero"><div class="shell">
+<div class="hero-grid"><div class="hero-copy">
+<p class="eyebrow">ENSEN CAREER FOR BUSINESS</p>
+<div class="hero-label"><span class="route-dot"></span><span class="route-dot green"></span>東西線・東葉高速線沿線を中心とした人材紹介</div>
+<h1>採用に、<br><em>もっと可能性を。</em></h1>
+<p class="lead">経歴やスキルだけでは見えない、その人らしさ。<br>地域に根ざした、人と企業の新しい出会いをつくります。</p>
+<div class="hero-actions"><a class="btn" href="#contact">採用について相談する</a><a class="btn btn-outline" href="#route">採用課題から探す</a></div>
+</div><div class="hero-visual">
+<img class="hero-photo" src="./hero.webp" alt="日本橋の街並みをイメージしたビジュアル" fetchpriority="high" width="1200" height="800">
+<div class="photo-overlay"><span class="route-dot"></span><div><strong>地域から、採用の選択肢を広げる。</strong><small>LOCAL CAREER, NEW POSSIBILITIES.</small></div></div>
+</div></div>
+<div class="route-strip"><span>中野</span><div class="rail" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><span>東葉勝田台</span></div>
+</div></div>
+
+<section class="philosophy" id="philosophy"><div class="shell">
+<div class="philosophy-main"><div class="philosophy-title"><span class="section-kicker">OUR PHILOSOPHY</span><p class="philosophy-eyebrow">沿線キャリアの考え方</p><h2>人の可能性を、<br><em>街の可能性へ。</em></h2></div>
+<div class="philosophy-copy"><p class="philosophy-lead">採用は、空いたポジションを埋めることだけではない。</p><p>人にはそれぞれ、得意なことも、目指す姿も、大切にしたい暮らしもあります。企業にも、求める役割や培ってきた文化があります。</p><p>私たちは、その双方を理解し、まだ知られていない選択肢を一緒に探します。一人ひとりのキャリアの可能性が広がることが、地元企業の活力、そして街の未来につながると考えています。</p></div></div>
+<div class="principles"><article><span class="principle-mark mark-blue"></span><h3>人を知る。</h3><p>経歴やスキルだけでなく、本人が目指す姿や得意なこと、仕事に向き合う姿勢を理解する。</p></article><article><span class="principle-mark mark-orange"></span><h3>企業を知る。</h3><p>仕事内容や条件に加えて、社風、期待する役割、成長できる環境まで理解する。</p></article><article><span class="principle-mark mark-green"></span><h3>街を知る。</h3><p>働く場所と暮らす場所のつながりを大切にし、地域の企業と人の出会いを増やす。</p></article></div>
+</div></section>
+
+<section class="finder" id="route"><div class="shell">
+<span class="section-kicker">FIND YOUR ROUTE</span><h2 class="heading">貴社の採用ルートを探す。</h2>
+<p class="intro">まずは、今感じている採用課題を選んでみてください。どのようなことから始めるとよいか、一緒に考えます。</p>
+<div class="finder-layout">
+<div class="finder-panel"><div class="panel-top"><strong>どんなことでお困りですか？</strong><small>複数選択可</small></div>
+<div class="options" id="choices">
+<label class="choice"><input type="checkbox" value="applications">応募がなかなか集まらない</label>
+<label class="choice"><input type="checkbox" value="retention">採用後のミスマッチを減らしたい</label>
+<label class="choice"><input type="checkbox" value="potential">未経験・ポテンシャル人材を採用したい</label>
+<label class="choice"><input type="checkbox" value="local">地域に根ざした採用がしたい</label>
+<label class="choice"><input type="checkbox" value="urgent">早めに採用したい</label>
+<label class="choice"><input type="checkbox" value="conditions">募集条件や仕事内容を整理したい</label>
+</div><div class="finder-bottom"><button id="resetChoices" class="text-button" type="button">選択をクリア</button></div></div>
+<div class="recommendation" id="recommendation" aria-live="polite">
+<span class="rec-label">おすすめの進め方</span><h3 id="rec-title">まずは採用課題を選択</h3>
+<p id="rec-desc">貴社の状況に合わせて、沿線キャリアでできることをご案内します。</p><ul id="rec-list" class="rec-list"></ul>
+<a class="btn" id="rec-contact" href="#contact" hidden>この内容で相談する</a>
+</div></div></div></section>
+
+<section id="service" class="services"><div class="shell">
+<span class="section-kicker">OUR SERVICE</span><h2 class="heading">企業と人をつなぐ、<br>地域密着型の人材紹介。</h2>
+<p class="intro">求人を掲載して終わりではありません。企業の採用条件や職場環境を理解し、求職者と面談したうえで、双方に合う可能性を考えます。</p>
+<div class="service-map">
+<div class="map-title"><span class="line-tag">E</span>人材紹介サービス</div>
+<div class="map-steps">
+<div class="map-step"><span class="stop"></span><strong>求人受付</strong><p>業務内容や採用背景、求める人材を確認。</p></div>
+<div class="map-step"><span class="stop"></span><strong>募集・集客</strong><p>沿線キャリアの求人サイトなどを活用。</p></div>
+<div class="map-step"><span class="stop"></span><strong>面談・マッチング</strong><p>希望・経験・価値観を確認し、ご紹介。</p></div>
+<div class="map-step"><span class="stop"></span><strong>選考・採用</strong><p>企業と候補者の間に入り、選考をサポート。</p></div>
+</div>
+<div class="map-branch">
+<div class="branch-card"><h4>求人サイト</h4><p>人材紹介の募集経路として活用。求人掲載そのものに掲載料はかかりません。公開求人は原則、企業名を伏せた形式で掲載し、必要な求人情報はご案内します。</p><a class="text-link" href="https://jobs.ensen-career.jp/" target="_blank" rel="noopener">求人サイトを見る</a></div>
+<div class="branch-card future"><h4>採用支援・地域分析 <span class="status">構想中</span></h4><p>採用市場や求人条件の分析、入社後の定着支援など、今後のサービス拡張として検討しています。現時点では提供準備中です。</p></div>
+</div></div>
+</div></section>
+
+<section class="lab" id="lab"><div class="shell lab-grid">
+<div class="lab-copy"><span class="section-kicker">SELF-ANALYSIS LAB</span><h2 class="heading">履歴書だけでは、<br>見えないものがある。</h2>
+<p>沿線キャリアでは、求職者が自分の強みや課題、仕事で大切にしたいことを整理できる「自己分析ラボ」を用意しています。</p><p>本人の自己理解を深めることを目的としたツールです。企業の採用ご担当者様も、ぜひ実際に体験してみてください。</p>
+<a class="btn btn-blue" href="https://test.ensen-career.jp/" target="_blank" rel="noopener">自己分析ラボを体験する</a>
+<p class="fine">診断結果だけで採否や職業適性を判断するものではありません。本人の同意のもと、面談で認識を確認し、仕事に関連する情報を必要に応じて活用します。</p></div>
+<div class="lab-visual"><div class="lab-head"><div class="lab-symbol">✳</div><div>沿線キャリア 自己分析ラボ<small>自己理解を深める4つの視点</small></div></div>
+<div class="quad"><div class="quad-item"><span>WORK STYLE</span><strong>働き方の傾向</strong></div><div class="quad-item"><span>STRENGTHS</span><strong>得意なこと</strong></div><div class="quad-item"><span>CHALLENGES</span><strong>苦手・負担</strong></div><div class="quad-item"><span>VALUES</span><strong>価値観</strong></div></div>
+<p class="lab-foot">適性を決めつけるためではなく、面談やキャリア選択のヒントとして。</p></div>
+</div></section>
+
+<section class="commute" id="commute"><div class="shell commute-grid">
+<div><span class="section-kicker">COMMUTE SIMULATOR</span><h2 class="heading">通勤時間を変えると、<br>暮らしはどう変わる？</h2><p class="intro">近くで働く選択肢を考えるきっかけに。片道の通勤時間と年間の出勤日数から、年間の移動時間を比較できます。</p>
+<div class="controls">
+<div><label class="control-label" for="beforeTime">現在の片道通勤時間 <output id="beforeOut">60<small> 分</small></output></label><input type="range" id="beforeTime" min="0" max="120" step="5" value="60"><div class="range-hint"><span>0分</span><span>120分</span></div></div>
+<div><label class="control-label" for="afterTime">変更後の片道通勤時間 <output id="afterOut">20<small> 分</small></output></label><input type="range" id="afterTime" min="0" max="120" step="5" value="20"><div class="range-hint"><span>0分</span><span>120分</span></div></div>
+<div><label class="control-label" for="workDays">年間出勤日数 <output id="daysOut">240<small> 日</small></output></label><input type="range" id="workDays" min="20" max="320" step="10" value="240"><div class="range-hint"><span>20日</span><span>320日</span></div></div>
+</div></div>
+<div class="time-panel" aria-live="polite"><span class="caption" id="timeCaption">年間で生まれる時間</span><div class="big-time"><span id="timeValue">320</span><small>時間</small></div>
+<div class="time-bars"><div class="time-bar"><span>現在</span><div class="track"><div id="barBefore" class="bar-fill" style="width:100%"></div></div><span id="beforeHours">480h</span></div><div class="time-bar"><span>変更後</span><div class="track"><div id="barAfter" class="bar-fill after" style="width:33.33%"></div></div><span id="afterHours">160h</span></div></div>
+<p class="fine">往復の通勤時間×出勤日数で算出した概算です。採用、定着、生産性などの効果を保証するものではありません。</p></div>
+</div></section>
+
+<section class="area"><div class="shell">
+<div class="area-card"><div><span class="section-kicker">SERVICE AREA</span><h2 class="subhead">東西線・東葉高速線を中心に。</h2><p>沿線に勤務地を持つ企業様を中心に、正社員・パートなどの採用をご相談いただけます。沿線外や経験者採用についても、まずはご相談ください。</p></div><div class="area-route"><div class="area-line"><span class="line-badge">T</span><div>東京メトロ東西線<br><span>中野 〜 西船橋</span></div></div><div class="area-line"><span class="line-badge ty">TR</span><div>東葉高速線<br><span>西船橋 〜 東葉勝田台</span></div></div></div></div>
+</div></section>
+
+<section class="process" id="flow"><div class="shell"><span class="section-kicker">HOW IT WORKS</span><h2 class="heading">ご利用の流れ</h2><p class="intro">採用したい仕事内容や時期が決まりきっていない段階からでも、ご相談いただけます。</p>
+<div class="flow">
+<article class="flow-item"><span class="step-number">STEP 01</span><strong>お問い合わせ</strong><p>現在の採用状況をお聞かせください。</p></article>
+<article class="flow-item"><span class="step-number">STEP 02</span><strong>ヒアリング</strong><p>条件や職場環境、求める人物像を確認。</p></article>
+<article class="flow-item"><span class="step-number">STEP 03</span><strong>ご契約・募集</strong><p>紹介条件を確認し、求人募集を開始します。</p></article>
+<article class="flow-item"><span class="step-number">STEP 04</span><strong>ご紹介・選考</strong><p>双方の希望を踏まえて候補者をご紹介。</p></article>
+<article class="flow-item"><span class="step-number">STEP 05</span><strong>採用</strong><p>内定から入社までの調整をお手伝いします。</p></article>
+</div></div></section>
+
+<section class="faq" id="faq"><div class="shell"><span class="section-kicker">FAQ</span><h2 class="heading">よくあるご質問</h2>
+<div class="faq-list">
+<details><summary>沿線以外の勤務地でも相談できますか？</summary><p>東西線・東葉高速線沿線を中心としていますが、沿線以外の勤務地についてもご相談ください。ご紹介可能な範囲を確認いたします。</p></details>
+<details><summary>経験者の採用やパート採用も相談できますか？</summary><p>はい。未経験・ポテンシャル人材の採用に加え、経験者採用やパートなども、募集内容に応じてご相談いただけます。</p></details>
+<details><summary>求人の掲載に料金はかかりますか？</summary><p>人材紹介サービスの一環として掲載する求人に、掲載料はかかりません。人材紹介の手数料やご契約条件については、個別にご案内します。</p></details>
+<details><summary>すぐに採用したい場合はどうすればよいですか？</summary><p>希望の入社時期や募集人数をお問い合わせ時にお知らせください。採用条件や候補者の状況を確認し、対応可能な進め方をご案内します。</p></details>
+<details><summary>自己分析の結果だけで人材が紹介されるのですか？</summary><p>いいえ。診断は自己理解のための参考情報です。面談を通じて希望や経験、職務に関する内容などを確認してご紹介します。</p></details>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="shell contact-grid">
+<div class="contact-copy"><span class="section-kicker">NEXT STATION</span><h2 class="heading">採用について、<br>まずは<br>ご相談ください。</h2><p>採用が決まっている企業様はもちろん、<br>サービス内容を知りたい、採用方針を考えたいという段階でもご相談いただけます。</p><div class="contact-mini"><strong>お問い合わせ後の流れ</strong><ol><li>内容を担当者が確認</li><li>メールなどでご連絡</li><li>必要に応じてお打ち合わせ</li></ol></div><p class="contact-note">求人条件や募集職種は、初回のお問い合わせ時に決まっていなくても問題ありません。</p></div>
+<form class="contact-form" id="contactForm" method="post" autocomplete="off">
+<p class="form-notice"><strong>確認用プレビュー：</strong>入力内容は外部に送信・保存されません。実際の連絡先は入力せず、フォームの動作をお試しください。</p>
+<fieldset id="previewFields" disabled style="border:0;padding:0;margin:0;min-inline-size:0">
+<fieldset class="topic-group"><legend>お問い合わせの目的 <span class="required">必須</span></legend><p class="topic-guide">最も近いものを1つお選びください。</p>
+<div class="topic-options">
+<label class="topic-option"><input type="radio" name="topic" value="人材紹介を依頼・相談したい" required><span><strong>人材紹介を依頼・相談したい</strong><small>採用予定がある、人材を探している</small></span></label>
+<label class="topic-option"><input type="radio" name="topic" value="サービス内容や料金・契約条件を知りたい"><span><strong>サービス内容や料金・契約条件を知りたい</strong><small>まずはサービスの説明を聞きたい</small></span></label>
+<label class="topic-option"><input type="radio" name="topic" value="採用条件や求める人材について相談したい"><span><strong>採用条件や求める人材について相談したい</strong><small>求人条件が未定、募集内容を整理したい</small></span></label>
+<label class="topic-option"><input type="radio" name="topic" value="その他のお問い合わせ"><span><strong>その他のお問い合わせ</strong><small>お取引中のご連絡、その他のご相談</small></span></label>
+</div></fieldset>
+<div class="field selected-wrap" id="selectedWrap" hidden><span class="field-label">採用課題ナビから引き継いだ内容</span><div class="selected-chips" id="selectedChips"></div></div>
+<div class="form-grid contact-details">
+<label class="field"><span class="field-label">会社名 <span class="required">必須</span></span><input name="company" autocomplete="off" placeholder="株式会社〇〇" required maxlength="120"></label>
+<label class="field"><span class="field-label">ご担当者名 <span class="required">必須</span></span><input name="person" autocomplete="off" placeholder="山田 太郎" required maxlength="80"></label>
+<label class="field full"><span class="field-label">メールアドレス <span class="required">必須</span></span><input name="email" type="email" autocomplete="off" placeholder="example@example.com" required maxlength="160"></label>
+<label class="field"><span class="field-label">電話番号 <span class="optional">任意</span></span><input name="phone" type="tel" autocomplete="off" placeholder="03-0000-0000" maxlength="40"></label>
+<label class="field"><span class="field-label">企業サイトURL <span class="optional">任意</span></span><input name="website" type="url" placeholder="https://example.com/" maxlength="300"></label>
+<label class="field full"><span class="field-label">ご相談の詳細 <span class="optional">任意</span></span><small class="field-help" id="messageHint">まだ詳細が決まっていない場合は、空欄のままで構いません。</small><textarea name="message" id="contactMessage" placeholder="例：まずはサービスについて説明を聞きたい。" maxlength="2000"></textarea></label>
+<label class="checkbox-label field full" style="display:flex"><input type="checkbox" required name="previewConsent"><span>確認用プレビューであり、入力内容が送信されないことを確認しました。</span></label>
+</div>
+<div class="form-actions"><button class="btn" type="submit">入力内容を確認する（送信なし）</button><small>正式な受付フォームは準備中です。</small></div></fieldset>
+<noscript><p>プレビューにはJavaScriptを有効にしてください。</p></noscript>
+<div class="review" id="review" hidden role="status" tabindex="-1"><strong>入力内容の確認</strong><p id="reviewText"></p><p style="margin-top:10px;font-weight:700">実際のお問い合わせは送信されていません。</p></div>
+</form></div></section>
+</main>
+<footer><div class="shell">
+<div class="footer-grid"><div><div class="footer-brand">沿線キャリア</div><p>好きな街で、長く働く。<br>運営：合同会社アンスリウム<br>有料職業紹介事業 許可番号：13-ユ-316270</p></div><div class="footer-links"><a href="https://ensen-career.jp/">総合サイト</a><a href="https://jobs.ensen-career.jp/">求人サイト</a><a href="https://test.ensen-career.jp/">自己分析ラボ</a><a href="#contact">法人のお問い合わせ</a></div></div>
+<div class="footer-bottom"><span>© ENSEN CAREER / Anthurium LLC</span><span>東西線・東葉高速線沿線のキャリアを、もっと身近に。</span></div></div></footer>
+<div class="mobile-cta"><a href="#contact" class="btn">採用について相談する</a></div>
+<script>
+/* 本当に送信できるフォームは、受付設定・プライバシーポリシー・動作確認後に接続する。
+   TimeRex は受付成功後と自動返信メールに表示する予定。 */
+const issueInfo = {
+ applications:{label:"応募がなかなか集まらない",action:"求人内容と募集経路を確認し、候補者との接点をつくる"},
+ retention:{label:"採用後のミスマッチを減らしたい",action:"仕事内容・社風・本人の希望を面談で確認する"},
+ potential:{label:"未経験・ポテンシャル人材を採用したい",action:"教育環境と期待する役割を整理し、学ぶ姿勢や経験を確認する"},
+ local:{label:"地域に根ざした採用がしたい",action:"最寄り駅や通勤のしやすさを含めて候補者に提案する"},
+ urgent:{label:"早めに採用したい",action:"入社希望日と必須条件を整理し、紹介可能な候補者を確認する"},
+ conditions:{label:"募集条件や仕事内容を整理したい",action:"募集に向けて業務内容・勤務条件・求める人材像を整理する"}
+};
+const checks=[...document.querySelectorAll("#choices input")];
+const selected=()=>checks.filter(el=>el.checked).map(el=>el.value);
+function updateRoute(){
+ const ids=selected(), title=document.getElementById("rec-title"), desc=document.getElementById("rec-desc"), list=document.getElementById("rec-list"), cta=document.getElementById("rec-contact"), chips=document.getElementById("selectedChips");
+ list.replaceChildren();chips.replaceChildren();document.getElementById("selectedWrap").hidden=!ids.length;
+ if(!ids.length){
+  title.textContent="まずは採用課題を選択";desc.textContent="貴社の状況に合わせて、沿線キャリアでできることをご案内します。";cta.hidden=true;
+  return;
+ }
+ title.textContent="人材紹介サービス";
+ desc.textContent="まずはヒアリングから。選択した課題に合わせて、以下の進め方をご提案します。";
+ for(const id of ids){const li=document.createElement("li");li.textContent=issueInfo[id].action;list.append(li);const chip=document.createElement("span");chip.className="chip";chip.textContent=issueInfo[id].label;chips.append(chip)}
+ cta.hidden=false;
+}
+checks.forEach(el=>el.addEventListener("change",updateRoute));
+document.getElementById("resetChoices").addEventListener("click",()=>{checks.forEach(el=>el.checked=false);updateRoute()});
+updateRoute();
+const topics=[...document.querySelectorAll('input[name="topic"]')];
+const guidance={
+ "人材紹介を依頼・相談したい":"例：事務職を1名採用予定。入社時期は相談したい。",
+ "サービス内容や料金・契約条件を知りたい":"例：人材紹介の仕組みや費用について詳しく聞きたい。",
+ "採用条件や求める人材について相談したい":"例：未経験採用を検討しており、求める人物像を整理したい。",
+ "その他のお問い合わせ":"例：お取引に関する確認、その他のご相談。"
+};
+function updateTopic(){const checked=topics.find(r=>r.checked);document.getElementById("contactMessage").placeholder=checked?guidance[checked.value]:"例：まずはサービスについて説明を聞きたい。";}
+topics.forEach(r=>r.addEventListener("change",updateTopic));
+document.getElementById("rec-contact").addEventListener("click",()=>{if(!topics.some(r=>r.checked)){topics[0].checked=true;updateTopic();}});
+updateTopic();
+const before=document.getElementById("beforeTime"),after=document.getElementById("afterTime"),days=document.getElementById("workDays");
+const fmt=n=>new Intl.NumberFormat("ja-JP",{maximumFractionDigits:1}).format(n);
+function updateCommute(){
+ const a=Number(before.value),b=Number(after.value),d=Number(days.value);const x=a*2*d/60,y=b*2*d/60,delta=x-y,scale=Math.max(x,y,1);
+ document.getElementById("beforeOut").innerHTML=fmt(a)+"<small> 分</small>";
+ document.getElementById("afterOut").innerHTML=fmt(b)+"<small> 分</small>";
+ document.getElementById("daysOut").innerHTML=fmt(d)+"<small> 日</small>";
+ document.getElementById("timeCaption").textContent=delta>0?"年間で生まれる時間":delta<0?"年間で増える通勤時間":"年間の通勤時間の差";
+ document.getElementById("timeValue").textContent=fmt(Math.abs(delta));
+ document.getElementById("beforeHours").textContent=fmt(x)+"h";document.getElementById("afterHours").textContent=fmt(y)+"h";
+ document.getElementById("barBefore").style.width=(x/scale*100)+"%";document.getElementById("barAfter").style.width=(y/scale*100)+"%";
+}
+[before,after,days].forEach(el=>el.addEventListener("input",updateCommute));updateCommute();
+const menu=document.getElementById("menu"), menuButton=document.querySelector(".menu-toggle");
+menuButton.addEventListener("click",()=>{const open=menu.classList.toggle("open");menuButton.setAttribute("aria-expanded",String(open));menuButton.setAttribute("aria-label",open?"メニューを閉じる":"メニューを開く");menuButton.textContent=open?"×":"☰"});
+menu.querySelectorAll("a").forEach(el=>el.addEventListener("click",()=>{menu.classList.remove("open");menuButton.setAttribute("aria-expanded","false");menuButton.setAttribute("aria-label","メニューを開く");menuButton.textContent="☰"}));
+document.getElementById("contactForm").addEventListener("submit",event=>{
+ event.preventDefault();
+ const f=new FormData(event.currentTarget),lines=[["お問い合わせの目的","topic"],["会社名","company"],["担当者名","person"],["メールアドレス","email"],["電話番号","phone"],["企業サイト","website"]].map(([label,key])=>label+"："+(f.get(key)||"未入力"));
+ lines.push("採用課題："+(selected().map(id=>issueInfo[id].label).join("、")||"未選択"),"ご相談の詳細："+(f.get("message")||"未入力"));
+ document.getElementById("reviewText").textContent=lines.join("\n");
+ const review=document.getElementById("review");review.hidden=false;review.focus();review.scrollIntoView({block:"nearest",behavior:"smooth"});
+});
+document.getElementById("previewFields").disabled=false;
+</script>
+</body>
+</html>
