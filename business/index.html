@@ -132,6 +132,145 @@ footer{background:#0d2635}
 .finder,.lab,.commute,.contact{padding:53px 0}.finder-panel,.recommendation{padding:22px}.service-map{padding:21px}.map-title{font-size:20px}.lab-visual{transform:none;box-shadow:6px 6px 0 #f15a221e}.area{padding:0 0 52px}.contact-form{padding:20px}.contact-mini{padding:17px}.topic-option{padding:12px}.topic-option strong{font-size:14px}.topic-option small{font-size:12px}}
 @media(max-width:380px){.hero-photo{height:242px}.hero h1{font-size:40px}.philosophy h2{font-size:37px}}
 
+
+/* v3｜法人向けに読みやすい見出しと、通勤負担の比較 */
+.hero h1,.philosophy h2,.heading,.subhead,.principles h3,.recommendation h3,.feature h3,.map-title,.footer-brand{
+  font-family:"Noto Sans JP",sans-serif;
+  font-weight:600;
+  letter-spacing:-.025em;
+}
+.hero h1{font-weight:700;font-size:clamp(44px,4.8vw,68px);line-height:1.32;letter-spacing:-.055em}
+.philosophy h2{font-weight:600;line-height:1.38;letter-spacing:-.04em}
+.heading{line-height:1.5}
+.btn,.photo-overlay strong,.philosophy-copy .philosophy-lead,.lab-head,.topic-group legend,.topic-option strong,.map-step strong,.branch-card h4,.flow-item strong,.faq-list summary,.quad-item strong,.panel-top strong,.contact-mini strong,.brand-name,.hero-label,.control-label,.contact-form .field{font-weight:600}
+.brand-name,.footer-brand{font-family:"Noto Sans JP",sans-serif}
+.big-time{font-weight:600;font-variant-numeric:tabular-nums;font-size:clamp(44px,6.5vw,80px);line-height:1.12;letter-spacing:-.045em}
+.big-time small,.time-panel .caption{font-weight:600}
+.commute-grid{align-items:start;gap:42px}
+.commute .heading{max-width:20em}
+.time-panel{padding:32px 34px;min-width:0}
+.time-panel .caption{font-size:14px;letter-spacing:.035em}
+.time-bar{grid-template-columns:4.2em minmax(0,1fr) 5em}
+.time-bar>span:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.time-breakdown{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:9px 0 19px;padding:17px 0;border-top:1px solid #ffffff2e;border-bottom:1px solid #ffffff2e}
+.time-breakdown div{min-width:0}
+.time-breakdown div+div{border-left:1px solid #ffffff2e;padding-left:18px}
+.time-breakdown small{display:block;color:#c1d7e0;font-size:12px;font-weight:500;margin-bottom:5px}
+.time-breakdown strong{font:600 clamp(22px,3vw,32px)/1.2 Outfit,sans-serif;color:white;white-space:nowrap}
+.time-breakdown strong span{font:500 12px "Noto Sans JP",sans-serif;margin-left:3px}
+.commute-meaning{margin-top:35px;background:#f1f7f9;border-radius:7px;padding:26px 28px;border-left:4px solid var(--blue)}
+.commute-meaning .subhead{font-size:23px;margin:0 0 8px}
+.commute-meaning p{margin:0;color:var(--muted);font-size:15px}
+.commute-checks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:24px 0 0;padding-top:19px;border-top:1px solid #c8dce2}
+.commute-checks article{min-width:0}
+.commute-checks h3{font-size:16px;line-height:1.5;margin:0 0 7px;font-weight:600;color:var(--navy)}
+.commute-checks p{font-size:14px;line-height:1.75}
+.commute-checks h3::before{content:"";display:inline-block;width:9px;height:9px;vertical-align:2px;margin-right:8px;border:2px solid var(--deep);border-radius:50%}
+.commute-evidence{font-size:12px;color:var(--muted);margin:15px 0 0;line-height:1.75}
+.commute-evidence a{color:var(--deep);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1050px){.hero h1{font-size:clamp(40px,5.2vw,60px)}}
+@media(max-width:780px){.hero h1{font-size:clamp(33px,7.8vw,53px);line-height:1.35}.philosophy h2{font-size:clamp(32px,9vw,50px)}.commute-grid{gap:25px}.time-panel{padding:24px}.big-time{font-size:clamp(45px,11vw,67px)}.commute-meaning{margin-top:24px;padding:21px 19px}.commute-meaning .subhead{font-size:20px}.commute-checks{grid-template-columns:1fr;gap:15px}.commute-checks article+article{border-top:1px solid #d4e2e6;padding-top:14px}}
+
+
+/* Ver.4｜一画面にひとつの主役。内容を増やすのではなく、視線の流れを整理。 */
+:root{--max:1120px}
+.hero-visual{padding-bottom:0}
+.hero-photo{box-shadow:10px 10px 0 #009bbf12}
+.hero-secondary{font-size:14px;font-weight:600;color:var(--deep);text-underline-offset:4px;padding:10px 0;display:inline-flex;gap:10px;align-items:center}
+.hero-secondary:hover{text-decoration:underline}
+.hero-actions{column-gap:22px;row-gap:10px}
+.route-strip{margin-top:26px;opacity:.8}
+.eyebrow,.section-kicker{font-size:12px;letter-spacing:.08em;font-weight:600}
+.philosophy .section-kicker{font-family:"Noto Sans JP",sans-serif;font-size:14px;letter-spacing:.03em}
+.philosophy .principles{margin-top:31px;padding-top:24px}
+.philosophy .principle-mark{height:3px;width:22px;background:#79d6e8}
+.philosophy .principles h3{font-size:19px}
+.philosophy .principles p{font-size:14px}
+.finder-panel,.recommendation{box-shadow:none;border-radius:9px}
+.finder-panel{border:1px solid #cddce3}
+.recommendation{color:var(--navy);background:#f0f7f9;border:1px solid #d4e7ed;border-left:4px solid var(--blue)}
+.recommendation:before{display:none}
+.recommendation .rec-label{color:var(--deep);letter-spacing:0}
+.recommendation p{color:var(--muted)}
+.rec-list li:before{background:var(--blue)}
+.recommendation h3{font-size:22px}
+.choice{background:#fff;border:1px solid #dce5e9}
+.choice:has(input:checked){box-shadow:none}
+.service-intro{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:29px}
+.service-intro .heading,.service-intro .intro{margin-bottom:10px}
+.service-flow-link,.service-row .text-link{font-size:14px;color:var(--deep);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.service-map{background:transparent;border:0;border-radius:0;padding:0;box-shadow:none;border-top:1px solid #c8d9df}
+.service-row{display:grid;grid-template-columns:1fr 1.45fr;gap:34px;padding:24px 0;border-bottom:1px solid #c8d9df;align-items:start}
+.service-row-title{display:flex;gap:13px;align-items:baseline}
+.service-row-title .route-dot{flex:none;align-self:flex-start;margin-top:9px;box-shadow:none}
+.service-row h3{font-size:20px;line-height:1.55;font-weight:600;margin:0}
+.service-row p{font-size:15px;color:var(--muted);margin:0;line-height:1.8}
+.service-row .text-link{display:inline-block;margin-top:7px}
+.future-row .status{font-size:11px;font-weight:500;margin-left:4px}
+.service-area-inline{display:flex;align-items:baseline;gap:6px;margin-top:22px;color:var(--muted);font-size:14px}
+.service-area-inline .route-dot{width:10px;height:10px;border-width:2px;box-shadow:none}
+.service-area-inline p{margin:0 0 0 5px}
+.service-area-inline strong{font-weight:600}
+.lab{background:#fff;padding:76px 0;border-bottom:1px solid var(--line)}
+.lab .section-kicker{color:var(--deep)}
+.lab-visual{transform:none;box-shadow:none;border-radius:8px;background:#f6fafb;border:1px solid var(--line)}
+.lab-visual .quad-item{background:#fff;border:1px solid var(--line);min-height:80px}
+.lab-visual .lab-head{font-size:15px;margin-bottom:15px}
+.lab-visual .lab-symbol{background:var(--deep)}
+.lab-visual .quad-item span{font-size:10px;font-weight:500}
+.lab-copy .btn{background:#fff;color:var(--deep);border:1px solid #c1d4dc;min-height:46px}
+.lab-copy .btn:hover{background:var(--soft)}
+.commute{padding:80px 0;background:#fff}
+.commute .heading{max-width:none;margin:0 0 13px}
+.commute .intro{max-width:54em;margin-bottom:31px}
+.commute-grid{grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.controls{gap:21px}
+.control-label{font-weight:500}
+.time-panel{border-top:0;border-radius:9px;padding:29px 31px;min-height:initial}
+.big-time{margin:8px 0 4px;font-size:clamp(48px,6.2vw,76px);font-weight:600}
+.time-inline{margin:3px 0 18px;font-size:12px;color:#c9dfe7;line-height:2;font-weight:400}
+.time-inline strong{font-size:15px;font-weight:600;white-space:nowrap;color:#fff}
+.time-inline-divider{display:inline-block;color:#ffffff60;margin:0 5px}
+.time-bars{margin:0 0 17px;gap:9px;padding-top:14px;border-top:1px solid #ffffff25}
+.track{height:7px}
+.time-panel .fine{font-size:11px;line-height:1.65;color:#c1d7e0}
+.commute-note{margin-top:29px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+.commute-note>p{max-width:70em;line-height:1.85;margin:0 0 12px}
+.commute-note>p strong{font-size:16px;color:var(--navy);font-weight:600}
+.commute-sources{font-size:12px}
+.commute-sources summary{cursor:pointer;color:var(--deep);text-underline-offset:3px;text-decoration:underline;width:fit-content;max-width:100%}
+.commute-sources p{line-height:1.75;max-width:70em;margin:8px 0 0}
+.commute-sources a{color:var(--deep);text-decoration:underline;text-underline-offset:3px}
+.flow-item{box-shadow:none;background:transparent;border:0;border-top:2px solid #bdd2da;border-radius:0;padding:13px 13px 0 0;min-height:initial}
+.flow-item:not(:last-child):after{display:none}
+.flow-item strong{font-size:16px;font-weight:600}
+.step-number{font-weight:500;margin-bottom:7px}
+.contact-mini{background:transparent;border:0;border-top:1px solid #ffffff35;border-radius:0;padding:15px 0}
+.contact .heading{font-size:clamp(29px,3.7vw,43px)}
+.contact-form{box-shadow:none}
+@media(max-width:780px){
+ .hero-visual{padding-bottom:0}
+ .hero-secondary{padding:9px 0}
+ .philosophy .principle-mark{left:0;top:27px;width:21px}
+ .service-intro{grid-template-columns:1fr;gap:4px;margin-bottom:23px}
+ .service-row{grid-template-columns:1fr;gap:7px;padding:20px 0}
+ .service-row h3{font-size:18px}
+ .service-row-title .route-dot{margin-top:8px}
+ .service-area-inline{align-items:flex-start}
+ .service-area-inline .route-dot{margin-top:7px}
+ .lab{padding:53px 0}
+ .lab-visual{box-shadow:none;transform:none}
+ .commute{padding:53px 0 55px}
+ .commute-grid{grid-template-columns:1fr;gap:23px}
+ .time-panel{padding:22px}
+ .big-time{font-size:clamp(44px,10vw,66px)}
+ .time-inline{margin-bottom:14px}
+ .time-inline-divider{margin:0 2px}
+ .commute-note{margin-top:23px}
+ .flow-item{padding:12px 0 12px 69px;border-top:1px solid #c8d9df}
+ .step-number{top:16px;left:3px}
+}
+
 </style>
 </head>
 <body>
@@ -153,16 +292,16 @@ footer{background:#0d2635}
 <div class="hero-label"><span class="route-dot"></span><span class="route-dot green"></span>東西線・東葉高速線沿線を中心とした人材紹介</div>
 <h1>採用に、<br><em>もっと可能性を。</em></h1>
 <p class="lead">経歴やスキルだけでは見えない、その人らしさ。<br>地域に根ざした、人と企業の新しい出会いをつくります。</p>
-<div class="hero-actions"><a class="btn" href="#contact">採用について相談する</a><a class="btn btn-outline" href="#route">採用課題から探す</a></div>
+<div class="hero-actions"><a class="btn" href="#contact">採用について相談する</a><a class="hero-secondary" href="#route">採用課題から探す <span aria-hidden="true">→</span></a></div>
 </div><div class="hero-visual">
 <img class="hero-photo" src="./hero.webp" alt="日本橋の街並みをイメージしたビジュアル" fetchpriority="high" width="1200" height="800">
-<div class="photo-overlay"><span class="route-dot"></span><div><strong>地域から、採用の選択肢を広げる。</strong><small>LOCAL CAREER, NEW POSSIBILITIES.</small></div></div>
+
 </div></div>
 <div class="route-strip"><span>中野</span><div class="rail" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><span>東葉勝田台</span></div>
 </div></div>
 
 <section class="philosophy" id="philosophy"><div class="shell">
-<div class="philosophy-main"><div class="philosophy-title"><span class="section-kicker">OUR PHILOSOPHY</span><p class="philosophy-eyebrow">沿線キャリアの考え方</p><h2>人の可能性を、<br><em>街の可能性へ。</em></h2></div>
+<div class="philosophy-main"><div class="philosophy-title"><span class="section-kicker">沿線キャリアの考え方</span><h2>人の可能性を、<br><em>街の可能性へ。</em></h2></div>
 <div class="philosophy-copy"><p class="philosophy-lead">採用は、空いたポジションを埋めることだけではない。</p><p>人にはそれぞれ、得意なことも、目指す姿も、大切にしたい暮らしもあります。企業にも、求める役割や培ってきた文化があります。</p><p>私たちは、その双方を理解し、まだ知られていない選択肢を一緒に探します。一人ひとりのキャリアの可能性が広がることが、地元企業の活力、そして街の未来につながると考えています。</p></div></div>
 <div class="principles"><article><span class="principle-mark mark-blue"></span><h3>人を知る。</h3><p>経歴やスキルだけでなく、本人が目指す姿や得意なこと、仕事に向き合う姿勢を理解する。</p></article><article><span class="principle-mark mark-orange"></span><h3>企業を知る。</h3><p>仕事内容や条件に加えて、社風、期待する役割、成長できる環境まで理解する。</p></article><article><span class="principle-mark mark-green"></span><h3>街を知る。</h3><p>働く場所と暮らす場所のつながりを大切にし、地域の企業と人の出会いを増やす。</p></article></div>
 </div></section>
@@ -187,20 +326,12 @@ footer{background:#0d2635}
 </div></div></div></section>
 
 <section id="service" class="services"><div class="shell">
-<span class="section-kicker">OUR SERVICE</span><h2 class="heading">企業と人をつなぐ、<br>地域密着型の人材紹介。</h2>
-<p class="intro">求人を掲載して終わりではありません。企業の採用条件や職場環境を理解し、求職者と面談したうえで、双方に合う可能性を考えます。</p>
+<div class="service-intro"><div><span class="section-kicker">OUR SERVICE</span><h2 class="heading">企業と人をつなぐ、<br>地域密着型の人材紹介。</h2></div><div><p class="intro">求人を掲載して終わりではありません。企業の採用条件や職場環境を理解し、求職者と面談したうえで、双方に合う可能性を考えます。</p><a href="#flow" class="text-link service-flow-link">ご利用の流れを見る <span aria-hidden="true">→</span></a></div></div>
 <div class="service-map">
-<div class="map-title"><span class="line-tag">E</span>人材紹介サービス</div>
-<div class="map-steps">
-<div class="map-step"><span class="stop"></span><strong>求人受付</strong><p>業務内容や採用背景、求める人材を確認。</p></div>
-<div class="map-step"><span class="stop"></span><strong>募集・集客</strong><p>沿線キャリアの求人サイトなどを活用。</p></div>
-<div class="map-step"><span class="stop"></span><strong>面談・マッチング</strong><p>希望・経験・価値観を確認し、ご紹介。</p></div>
-<div class="map-step"><span class="stop"></span><strong>選考・採用</strong><p>企業と候補者の間に入り、選考をサポート。</p></div>
+<div class="service-row"><div class="service-row-title"><span class="route-dot" aria-hidden="true"></span><h3>沿線の求人サイト</h3></div><div><p>人材紹介の募集経路として活用しています。求人掲載そのものに掲載料はかかりません。公開求人は原則、企業名を伏せた形式で掲載し、必要な求人情報をご案内します。</p><a class="text-link" href="https://jobs.ensen-career.jp/" target="_blank" rel="noopener">求人サイトを見る <span aria-hidden="true">↗</span></a></div></div>
+<div class="service-row future-row"><div class="service-row-title"><span class="route-dot green" aria-hidden="true"></span><h3>採用支援・地域分析 <span class="status">構想中</span></h3></div><p>採用市場や求人条件の分析、入社後の定着支援など、今後のサービス拡張として検討しています。現時点では提供準備中です。</p></div>
 </div>
-<div class="map-branch">
-<div class="branch-card"><h4>求人サイト</h4><p>人材紹介の募集経路として活用。求人掲載そのものに掲載料はかかりません。公開求人は原則、企業名を伏せた形式で掲載し、必要な求人情報はご案内します。</p><a class="text-link" href="https://jobs.ensen-career.jp/" target="_blank" rel="noopener">求人サイトを見る</a></div>
-<div class="branch-card future"><h4>採用支援・地域分析 <span class="status">構想中</span></h4><p>採用市場や求人条件の分析、入社後の定着支援など、今後のサービス拡張として検討しています。現時点では提供準備中です。</p></div>
-</div></div>
+<div class="service-area-inline"><span class="route-dot" aria-hidden="true"></span><span class="route-dot green" aria-hidden="true"></span><p><strong>対応エリア：</strong>東西線・東葉高速線沿線を中心に、正社員・パートなどの採用をご相談いただけます。沿線外や経験者採用もご相談ください。</p></div>
 </div></section>
 
 <section class="lab" id="lab"><div class="shell lab-grid">
@@ -213,20 +344,24 @@ footer{background:#0d2635}
 <p class="lab-foot">適性を決めつけるためではなく、面談やキャリア選択のヒントとして。</p></div>
 </div></section>
 
-<section class="commute" id="commute"><div class="shell commute-grid">
-<div><span class="section-kicker">COMMUTE SIMULATOR</span><h2 class="heading">通勤時間を変えると、<br>暮らしはどう変わる？</h2><p class="intro">近くで働く選択肢を考えるきっかけに。片道の通勤時間と年間の出勤日数から、年間の移動時間を比較できます。</p>
+<section class="commute" id="commute"><div class="shell">
+<span class="section-kicker">COMMUTE SIMULATOR</span>
+<h2 class="heading">通いやすさも、長く働くための条件に。</h2>
+<p class="intro">仕事内容や待遇に加えて、無理なく通えるかも採用時の大切な視点です。貴社へ通勤した場合の時間の違いを比較できます。</p>
+<div class="commute-grid">
 <div class="controls">
 <div><label class="control-label" for="beforeTime">現在の片道通勤時間 <output id="beforeOut">60<small> 分</small></output></label><input type="range" id="beforeTime" min="0" max="120" step="5" value="60"><div class="range-hint"><span>0分</span><span>120分</span></div></div>
-<div><label class="control-label" for="afterTime">変更後の片道通勤時間 <output id="afterOut">20<small> 分</small></output></label><input type="range" id="afterTime" min="0" max="120" step="5" value="20"><div class="range-hint"><span>0分</span><span>120分</span></div></div>
+<div><label class="control-label" for="afterTime">貴社への片道通勤時間（想定） <output id="afterOut">20<small> 分</small></output></label><input type="range" id="afterTime" min="0" max="120" step="5" value="20"><div class="range-hint"><span>0分</span><span>120分</span></div></div>
 <div><label class="control-label" for="workDays">年間出勤日数 <output id="daysOut">240<small> 日</small></output></label><input type="range" id="workDays" min="20" max="320" step="10" value="240"><div class="range-hint"><span>20日</span><span>320日</span></div></div>
+</div>
+<div class="time-panel" aria-live="polite">
+<span class="caption" id="timeCaption">1人あたり・年間で減らせる通勤時間</span><div class="big-time"><span id="timeValue">320</span><small>時間</small></div>
+<p class="time-inline"><span id="dailyCaption">出勤日1日あたりの短縮</span> <strong id="dailyTime">80<span>分</span></strong><span class="time-inline-divider" aria-hidden="true">／</span><span id="monthlyCaption">月平均の短縮</span> <strong id="monthlyTime">26.7<span>時間</span></strong></p>
+<div class="time-bars"><div class="time-bar"><span>現在</span><div class="track"><div id="barBefore" class="bar-fill" style="width:100%"></div></div><span id="beforeHours">480h</span></div><div class="time-bar"><span>貴社（想定）</span><div class="track"><div id="barAfter" class="bar-fill after" style="width:33.33%"></div></div><span id="afterHours">160h</span></div></div>
+<p class="fine">往復通勤時間×年間出勤日数による概算です。月平均は年間の差÷12。労働時間や定着率を算出するものではありません。</p>
 </div></div>
-<div class="time-panel" aria-live="polite"><span class="caption" id="timeCaption">年間で生まれる時間</span><div class="big-time"><span id="timeValue">320</span><small>時間</small></div>
-<div class="time-bars"><div class="time-bar"><span>現在</span><div class="track"><div id="barBefore" class="bar-fill" style="width:100%"></div></div><span id="beforeHours">480h</span></div><div class="time-bar"><span>変更後</span><div class="track"><div id="barAfter" class="bar-fill after" style="width:33.33%"></div></div><span id="afterHours">160h</span></div></div>
-<p class="fine">往復の通勤時間×出勤日数で算出した概算です。採用、定着、生産性などの効果を保証するものではありません。</p></div>
-</div></section>
-
-<section class="area"><div class="shell">
-<div class="area-card"><div><span class="section-kicker">SERVICE AREA</span><h2 class="subhead">東西線・東葉高速線を中心に。</h2><p>沿線に勤務地を持つ企業様を中心に、正社員・パートなどの採用をご相談いただけます。沿線外や経験者採用についても、まずはご相談ください。</p></div><div class="area-route"><div class="area-line"><span class="line-badge">T</span><div>東京メトロ東西線<br><span>中野 〜 西船橋</span></div></div><div class="area-line"><span class="line-badge ty">TR</span><div>東葉高速線<br><span>西船橋 〜 東葉勝田台</span></div></div></div></div>
+<div class="commute-note"><p><strong>採用時に、もう一つ確認したいこと。</strong><br>休息や家族との時間など、仕事以外の生活も含めて無理なく通い続けられる働き方か。沿線キャリアは、通勤条件も本人の希望とあわせて確認し、ミスマッチを防ぐための一つの材料として考えます。</p>
+<details class="commute-sources"><summary>通勤時間と仕事・生活の満足度に関する参考資料</summary><p>内閣府の2020年調査では、通勤・通学時間が長い層で仕事と生活の満足度が低い傾向が報告されています。海外の追跡研究でも長い通勤時間と離職意向に小さな関連が示されています。通勤時間だけで定着が決まるわけではありません。</p><p><a href="https://www5.cao.go.jp/keizai2/wellbeing/manzoku/pdf/report04_1_2.pdf#page=7" target="_blank" rel="noopener">内閣府「満足度・生活の質に関する調査」第4次報告書、図表1-4-11</a><br><a href="https://pubmed.ncbi.nlm.nih.gov/32124555/" target="_blank" rel="noopener">Elfering et al. (2020), PsyCh Journal</a></p></details></div>
 </div></section>
 
 <section class="process" id="flow"><div class="shell"><span class="section-kicker">HOW IT WORKS</span><h2 class="heading">ご利用の流れ</h2><p class="intro">採用したい仕事内容や時期が決まりきっていない段階からでも、ご相談いただけます。</p>
@@ -324,7 +459,12 @@ function updateCommute(){
  document.getElementById("beforeOut").innerHTML=fmt(a)+"<small> 分</small>";
  document.getElementById("afterOut").innerHTML=fmt(b)+"<small> 分</small>";
  document.getElementById("daysOut").innerHTML=fmt(d)+"<small> 日</small>";
- document.getElementById("timeCaption").textContent=delta>0?"年間で生まれる時間":delta<0?"年間で増える通勤時間":"年間の通勤時間の差";
+ document.getElementById("timeCaption").textContent=delta>0?"1人あたり・年間で減らせる通勤時間":delta<0?"1人あたり・年間で増える通勤時間":"1人あたり・年間の通勤時間の差";
+ const difference=delta>0?"短縮":delta<0?"増加":"差";
+ document.getElementById("dailyCaption").textContent="出勤日1日あたりの"+difference;
+ document.getElementById("monthlyCaption").textContent="月平均の"+difference;
+ document.getElementById("dailyTime").innerHTML=fmt(Math.abs(a-b)*2)+"<span>分</span>";
+ document.getElementById("monthlyTime").innerHTML=fmt(Math.abs(delta)/12)+"<span>時間</span>";
  document.getElementById("timeValue").textContent=fmt(Math.abs(delta));
  document.getElementById("beforeHours").textContent=fmt(x)+"h";document.getElementById("afterHours").textContent=fmt(y)+"h";
  document.getElementById("barBefore").style.width=(x/scale*100)+"%";document.getElementById("barAfter").style.width=(y/scale*100)+"%";
