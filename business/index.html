@@ -271,6 +271,19 @@ footer{background:#0d2635}
  .step-number{top:16px;left:3px}
 }
 
+
+/* 本番フォームの状態表示（他セクションは変更しない） */
+.contact-form .live-notice{background:#edf7f9;border-left-color:var(--deep);color:var(--navy);font-weight:400}
+.contact-form .privacy-note{padding:14px;background:#f4f8f9;border:1px solid #dce7ea;border-radius:6px;font-size:13px;line-height:1.8;font-weight:400}
+.privacy-note strong{display:block;margin-bottom:4px;font-weight:600}
+.privacy-note p{margin:0;font-weight:400;overflow-wrap:anywhere}
+.privacy-note a{color:var(--deep);text-decoration:underline}
+.contact-trap{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+.contact-form .btn:disabled{opacity:.66;cursor:wait;transform:none}
+.contact-status{margin:16px 0 0;padding:13px 14px;border-radius:6px;background:#f0f9fb;color:var(--navy);font-size:14px;line-height:1.7}
+.contact-status.is-error{background:#fff5ec;color:#8b4316;border:1px solid #f0d0b5}
+.contact-form .review{padding:24px;margin-top:10px}
+.contact-form .review strong{font-size:19px;color:var(--deep)}
 </style>
 </head>
 <body>
@@ -384,9 +397,9 @@ footer{background:#0d2635}
 
 <section class="contact" id="contact"><div class="shell contact-grid">
 <div class="contact-copy"><span class="section-kicker">NEXT STATION</span><h2 class="heading">採用について、<br>まずは<br>ご相談ください。</h2><p>採用が決まっている企業様はもちろん、<br>サービス内容を知りたい、採用方針を考えたいという段階でもご相談いただけます。</p><div class="contact-mini"><strong>お問い合わせ後の流れ</strong><ol><li>内容を担当者が確認</li><li>メールなどでご連絡</li><li>必要に応じてお打ち合わせ</li></ol></div><p class="contact-note">求人条件や募集職種は、初回のお問い合わせ時に決まっていなくても問題ありません。</p></div>
-<form class="contact-form" id="contactForm" method="post" autocomplete="off">
-<p class="form-notice"><strong>確認用プレビュー：</strong>入力内容は外部に送信・保存されません。実際の連絡先は入力せず、フォームの動作をお試しください。</p>
-<fieldset id="previewFields" disabled style="border:0;padding:0;margin:0;min-inline-size:0">
+<form class="contact-form" id="contactForm" method="post" autocomplete="on">
+<p class="form-notice live-notice">必須項目を入力し、情報のお取り扱いに同意のうえ送信してください。お問い合わせは担当者が確認し、メール等でご連絡いたします。</p>
+<fieldset id="contactFields" disabled style="border:0;padding:0;margin:0;min-inline-size:0">
 <fieldset class="topic-group"><legend>お問い合わせの目的 <span class="required">必須</span></legend><p class="topic-guide">最も近いものを1つお選びください。</p>
 <div class="topic-options">
 <label class="topic-option"><input type="radio" name="topic" value="人材紹介を依頼・相談したい" required><span><strong>人材紹介を依頼・相談したい</strong><small>採用予定がある、人材を探している</small></span></label>
@@ -396,17 +409,20 @@ footer{background:#0d2635}
 </div></fieldset>
 <div class="field selected-wrap" id="selectedWrap" hidden><span class="field-label">採用課題ナビから引き継いだ内容</span><div class="selected-chips" id="selectedChips"></div></div>
 <div class="form-grid contact-details">
-<label class="field"><span class="field-label">会社名 <span class="required">必須</span></span><input name="company" autocomplete="off" placeholder="株式会社〇〇" required maxlength="120"></label>
-<label class="field"><span class="field-label">ご担当者名 <span class="required">必須</span></span><input name="person" autocomplete="off" placeholder="山田 太郎" required maxlength="80"></label>
-<label class="field full"><span class="field-label">メールアドレス <span class="required">必須</span></span><input name="email" type="email" autocomplete="off" placeholder="example@example.com" required maxlength="160"></label>
-<label class="field"><span class="field-label">電話番号 <span class="optional">任意</span></span><input name="phone" type="tel" autocomplete="off" placeholder="03-0000-0000" maxlength="40"></label>
+<label class="field"><span class="field-label">会社名 <span class="required">必須</span></span><input name="company" autocomplete="organization" placeholder="株式会社〇〇" required maxlength="120"></label>
+<label class="field"><span class="field-label">ご担当者名 <span class="required">必須</span></span><input name="person" autocomplete="name" placeholder="山田 太郎" required maxlength="80"></label>
+<label class="field full"><span class="field-label">メールアドレス <span class="required">必須</span></span><input name="email" type="email" autocomplete="email" placeholder="example@example.com" required maxlength="160"></label>
+<label class="field"><span class="field-label">電話番号 <span class="optional">任意</span></span><input name="phone" type="tel" autocomplete="tel" placeholder="03-0000-0000" maxlength="40"></label>
 <label class="field"><span class="field-label">企業サイトURL <span class="optional">任意</span></span><input name="website" type="url" placeholder="https://example.com/" maxlength="300"></label>
 <label class="field full"><span class="field-label">ご相談の詳細 <span class="optional">任意</span></span><small class="field-help" id="messageHint">まだ詳細が決まっていない場合は、空欄のままで構いません。</small><textarea name="message" id="contactMessage" placeholder="例：まずはサービスについて説明を聞きたい。" maxlength="2000"></textarea></label>
-<label class="checkbox-label field full" style="display:flex"><input type="checkbox" required name="previewConsent"><span>確認用プレビューであり、入力内容が送信されないことを確認しました。</span></label>
+<div class="field full privacy-note" id="privacyNotice"><strong>入力情報のお取り扱い</strong><p>ご入力いただいた情報は、合同会社アンスリウムが、お問い合わせへの回答・連絡、採用支援のご提案、対応履歴の管理のために利用し、Googleのサービスを利用して管理します。応募者の個人情報や機微な情報は入力しないでください。情報のお取り扱いに関するご連絡は <a href="mailto:contact@ensen-career.jp">contact@ensen-career.jp</a> までお願いします。</p></div>
+<label class="checkbox-label field full" style="display:flex"><input type="checkbox" required name="consent" value="yes" aria-describedby="privacyNotice"><span>上記の入力情報のお取り扱いに同意します。 <span class="required">必須</span></span></label>
 </div>
-<div class="form-actions"><button class="btn" type="submit">入力内容を確認する（送信なし）</button><small>正式な受付フォームは準備中です。</small></div></fieldset>
-<noscript><p>プレビューにはJavaScriptを有効にしてください。</p></noscript>
-<div class="review" id="review" hidden role="status" tabindex="-1"><strong>入力内容の確認</strong><p id="reviewText"></p><p style="margin-top:10px;font-weight:700">実際のお問い合わせは送信されていません。</p></div>
+<div class="contact-trap" aria-hidden="true"><label>FAX（入力不要）<input type="text" name="fax" tabindex="-1" autocomplete="off"></label></div>
+<div class="form-actions"><button class="btn" type="submit" id="submitContact">お問い合わせを送信する</button><small>送信後、受付確認メールをお送りします。</small></div></fieldset>
+<noscript><p>フォームの送信にはJavaScriptが必要です。メールでのお問い合わせは <a href="mailto:contact@ensen-career.jp">contact@ensen-career.jp</a> へお願いします。</p></noscript>
+<p class="contact-status" id="contactStatus" role="status" aria-live="polite" hidden></p>
+<div class="review" id="review" hidden role="status" tabindex="-1"><strong>お問い合わせを受け付けました。</strong><p id="reviewText"></p><p style="margin-top:12px">担当者が内容を確認し、ご連絡いたします。受付確認メールが届かない場合は、迷惑メールフォルダもご確認ください。</p></div>
 </form></div></section>
 </main>
 <footer><div class="shell">
@@ -414,8 +430,7 @@ footer{background:#0d2635}
 <div class="footer-bottom"><span>© ENSEN CAREER / Anthurium LLC</span><span>東西線・東葉高速線沿線のキャリアを、もっと身近に。</span></div></div></footer>
 <div class="mobile-cta"><a href="#contact" class="btn">採用について相談する</a></div>
 <script>
-/* 本当に送信できるフォームは、受付設定・プライバシーポリシー・動作確認後に接続する。
-   TimeRex は受付成功後と自動返信メールに表示する予定。 */
+/* 法人お問い合わせフォーム｜本番受付 */
 const issueInfo = {
  applications:{label:"応募がなかなか集まらない",action:"求人内容と募集経路を確認し、候補者との接点をつくる"},
  retention:{label:"採用後のミスマッチを減らしたい",action:"仕事内容・社風・本人の希望を面談で確認する"},
@@ -473,14 +488,122 @@ function updateCommute(){
 const menu=document.getElementById("menu"), menuButton=document.querySelector(".menu-toggle");
 menuButton.addEventListener("click",()=>{const open=menu.classList.toggle("open");menuButton.setAttribute("aria-expanded",String(open));menuButton.setAttribute("aria-label",open?"メニューを閉じる":"メニューを開く");menuButton.textContent=open?"×":"☰"});
 menu.querySelectorAll("a").forEach(el=>el.addEventListener("click",()=>{menu.classList.remove("open");menuButton.setAttribute("aria-expanded","false");menuButton.setAttribute("aria-label","メニューを開く");menuButton.textContent="☰"}));
-document.getElementById("contactForm").addEventListener("submit",event=>{
+const ENSEN_CONTACT_ENDPOINT = "https://script.google.com/macros/s/AKfycbxb9gUmRQvv3kenxUPhDlhCZ19qyEvwVBeNfz_Tid2ieaj-tXCePfZmLjM21cWjO5rC7g/exec";
+const ENSEN_PRIVACY_VERSION = "2026-12-25-v1";
+const contactForm = document.getElementById("contactForm");
+const contactFields = document.getElementById("contactFields");
+const contactStatus = document.getElementById("contactStatus");
+const contactButton = document.getElementById("submitContact");
+let busy = false, accepted = false, previousPayload = "", previousRequest = "";
+
+function makeRequestId(){
+ if(crypto.randomUUID) return crypto.randomUUID();
+ const bytes=crypto.getRandomValues(new Uint8Array(16));
+ bytes[6]=(bytes[6]&15)|64; bytes[8]=(bytes[8]&63)|128;
+ const h=Array.from(bytes,b=>b.toString(16).padStart(2,"0")).join("");
+ return [h.slice(0,8),h.slice(8,12),h.slice(12,16),h.slice(16,20),h.slice(20)].join("-");
+}
+function showContactStatus(message,error=false){
+ contactStatus.textContent=message;
+ contactStatus.classList.toggle("is-error",error);
+ contactStatus.hidden=!message;
+}
+const delay=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+
+// A simple POST avoids a preflight request. If the redirect prevents the browser
+// from reading the response, ask the server for the opaque receipt only.
+async function sendContact(params){
+ const controller=new AbortController();
+ const timeout=setTimeout(()=>controller.abort(),25000);
+ try{
+  const response=await fetch(ENSEN_CONTACT_ENDPOINT,{method:"POST",body:params,credentials:"omit",
+    redirect:"follow",referrerPolicy:"no-referrer",signal:controller.signal});
+  if(!response.ok) throw new Error("HTTP");
+  return await response.json();
+ }finally{clearTimeout(timeout);}
+}
+function lookupReceipt(requestId){
+ return new Promise(resolve=>{
+  const callback="ensenReceipt_"+makeRequestId().replace(/-/g,"");
+  const script=document.createElement("script");
+  let settled=false;
+  const finish=value=>{
+   if(settled)return;settled=true;clearTimeout(timer);
+   script.remove();delete window[callback];resolve(value);
+  };
+  window[callback]=result=>finish(Boolean(result&&result.accepted===true&&result.receiptId==="EC-"+requestId));
+  const timer=setTimeout(()=>finish(false),6500);
+  const url=new URL(ENSEN_CONTACT_ENDPOINT);
+  url.searchParams.set("requestId",requestId);
+  url.searchParams.set("callback",callback);
+  script.referrerPolicy="no-referrer";
+  script.src=url.href;
+  script.onerror=()=>finish(false);
+  document.head.append(script);
+ });
+}
+async function waitForReceipt(requestId){
+ for(const ms of [1000,2500,5000]){
+  await delay(ms);
+  if(await lookupReceipt(requestId))return true;
+ }
+ return false;
+}
+function confirmContact(receiptId){
+ accepted=true;
+ contactForm.reset();
+ updateTopic();
+ contactFields.hidden=true;
+ showContactStatus("");
+ document.getElementById("reviewText").textContent="受付ID： "+receiptId;
+ const review=document.getElementById("review");
+ review.hidden=false;
+ review.focus();
+ review.scrollIntoView({block:"nearest",behavior:"smooth"});
+}
+const contactErrors={
+ CLOSED:"現在フォームの受付を停止しています。contact@ensen-career.jp へお問い合わせください。",
+ INVALID:"入力内容をご確認ください。メールアドレスや企業サイトURLなどに誤りがないかご確認ください。",
+ CONSENT:"情報のお取り扱いへの同意を確認できませんでした。ページを再読み込みし、再度ご確認ください。",
+ RATE_LIMIT:"短時間に多くのお問い合わせがあり、現在フォームから受付できません。時間をおいてお試しいただくか、contact@ensen-career.jp へご連絡ください。"
+};
+contactForm.addEventListener("submit",async event=>{
  event.preventDefault();
- const f=new FormData(event.currentTarget),lines=[["お問い合わせの目的","topic"],["会社名","company"],["担当者名","person"],["メールアドレス","email"],["電話番号","phone"],["企業サイト","website"]].map(([label,key])=>label+"："+(f.get(key)||"未入力"));
- lines.push("採用課題："+(selected().map(id=>issueInfo[id].label).join("、")||"未選択"),"ご相談の詳細："+(f.get("message")||"未入力"));
- document.getElementById("reviewText").textContent=lines.join("\n");
- const review=document.getElementById("review");review.hidden=false;review.focus();review.scrollIntoView({block:"nearest",behavior:"smooth"});
+ if(busy||accepted||!contactForm.reportValidity())return;
+ const params=new URLSearchParams(new FormData(contactForm));
+ params.set("issues",selected().map(id=>issueInfo[id].label).join("、"));
+ params.set("privacyVersion",ENSEN_PRIVACY_VERSION);
+ const payload=params.toString();
+ if(payload!==previousPayload||!previousRequest){
+  previousRequest=makeRequestId();previousPayload=payload;
+ }
+ const requestId=previousRequest;
+ params.set("requestId",requestId);
+ busy=true;
+ contactFields.disabled=true;
+ contactButton.textContent="送信中…";
+ showContactStatus("受付を確認しています。そのままお待ちください。");
+ try{
+  let result=null;
+  try{result=await sendContact(params);}catch(err){/* response may be blocked after the POST */}
+  if(result&&result.ok===true&&result.receiptId==="EC-"+requestId){
+   confirmContact(result.receiptId);return;
+  }
+  if(result&&result.ok===false&&contactErrors[result.code]){
+   showContactStatus(contactErrors[result.code],true);return;
+  }
+  if(await waitForReceipt(requestId)){
+   confirmContact("EC-"+requestId);return;
+  }
+  showContactStatus("送信結果を確認できませんでした。既に受け付けている可能性があります。同じ内容のまま、時間をおいて再試行してください。お急ぎの場合は contact@ensen-career.jp へご連絡ください。",true);
+ }catch(err){
+  showContactStatus("受付を確認できませんでした。同じ内容のまま時間をおいて再試行してください。お急ぎの場合は contact@ensen-career.jp へご連絡ください。",true);
+ }finally{
+  busy=false;
+  if(!accepted){contactFields.disabled=false;contactButton.textContent="お問い合わせを送信する";}
+ }
 });
-document.getElementById("previewFields").disabled=false;
+contactFields.disabled=false;
 </script>
 </body>
 </html>
