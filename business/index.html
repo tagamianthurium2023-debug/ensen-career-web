@@ -285,6 +285,18 @@ footer{background:#0d2635}
 .contact-form .review{padding:24px;margin-top:10px}
 .contact-form .review strong{font-size:19px;color:var(--deep)}
 </style>
+<style>
+/* アクセス解析の同意設定 */
+#analyticsNotice{position:fixed;z-index:30;bottom:20px;right:20px;width:min(440px,calc(100% - 40px));background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:15px 17px;box-shadow:0 8px 30px #18334424;font-size:13px;line-height:1.65}
+#analyticsNotice strong{display:block;font-size:14px;font-weight:700}
+#analyticsNotice p{margin:6px 0 10px}
+#analyticsNotice a{text-decoration:underline;color:var(--deep)}
+#analyticsNotice .analytics-actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+#analyticsNotice button{border:1px solid var(--deep);border-radius:6px;padding:6px 13px;font-size:13px;background:#fff;color:var(--deep);min-height:36px}
+#analyticsNotice button[data-choice="yes"]{background:var(--deep);color:white}
+#analyticsSettings{background:none;color:inherit;border:0;padding:0;text-decoration:underline;font:inherit;cursor:pointer}
+@media(max-width:780px){#analyticsNotice{bottom:calc(76px + env(safe-area-inset-bottom));right:12px;width:calc(100% - 24px);padding:12px 14px}}
+</style>
 </head>
 <body>
 <!-- Designed with Ayami Tagami.
@@ -427,8 +439,70 @@ footer{background:#0d2635}
 </main>
 <footer><div class="shell">
 <div class="footer-grid"><div><div class="footer-brand">沿線キャリア</div><p>好きな街で、長く働く。<br>運営：合同会社アンスリウム<br>有料職業紹介事業 許可番号：13-ユ-316270</p></div><div class="footer-links"><a href="https://ensen-career.jp/">総合サイト</a><a href="https://jobs.ensen-career.jp/">求人サイト</a><a href="https://test.ensen-career.jp/">自己分析ラボ</a><a href="#contact">法人のお問い合わせ</a></div></div>
-<div class="footer-bottom"><span>© ENSEN CAREER / Anthurium LLC</span><span>東西線・東葉高速線沿線のキャリアを、もっと身近に。</span></div></div></footer>
+<div class="footer-bottom"><span>© ENSEN CAREER / Anthurium LLC</span><span>東西線・東葉高速線沿線のキャリアを、もっと身近に。</span><button type="button" id="analyticsSettings" aria-controls="analyticsNotice">アクセス解析の設定</button></div></div></footer>
 <div class="mobile-cta"><a href="#contact" class="btn">採用について相談する</a></div>
+<aside id="analyticsNotice" hidden aria-label="アクセス解析の設定">
+<strong>アクセス解析について</strong>
+<p>当サイトでは、サイト改善のためにGoogle Analyticsを利用する場合があります。同意すると閲覧状況等がGoogleに送信されます。フォームの入力内容は解析に送信しません。<a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener noreferrer">Googleでのデータの使用</a></p>
+<div class="analytics-actions"><button type="button" data-choice="no">許可しない</button><button type="button" data-choice="yes">許可する</button></div>
+</aside>
+<script>
+(function(){
+ "use strict";
+ const id="G-QXTLNZHTVQ", key="ensen_analytics_consent_v1";
+ const banner=document.getElementById("analyticsNotice");
+ const settings=document.getElementById("analyticsSettings");
+ let choice=null, started=false, installed=false, leadSent=false;
+ try{choice=localStorage.getItem(key);}catch(e){}
+ const permittedHost=location.hostname==="ensen-career.jp"||location.hostname==="www.ensen-career.jp";
+ const page="https://ensen-career.jp/business/";
+ let referrer="";
+ try{if(document.referrer)referrer=new URL(document.referrer).origin+"/";}catch(e){}
+ // Only fixed event names and fixed, non-identifying page metadata are forwarded.
+ function event(name){
+  if(!started||choice!=="yes"||!["business_contact_click","generate_lead"].includes(name))return;
+  if(name==="generate_lead"){if(leadSent)return;leadSent=true;}
+  window.gtag("event",name,{page_location:page,page_referrer:referrer,page_title:"法人のお客様へ｜沿線キャリア",send_to:id});
+ }
+ function start(){
+  if(started||choice!=="yes"||!permittedHost)return;
+  started=true;
+  window["ga-disable-"+id]=false;
+  if(installed){window.gtag("consent","update",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});return;}
+  installed=true;
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){window.dataLayer.push(arguments);};
+  window.gtag("consent","default",{analytics_storage:"granted",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});
+  window.gtag("js",new Date());
+  window.gtag("config",id,{send_page_view:false,page_location:page,page_referrer:referrer,page_title:"法人のお客様へ｜沿線キャリア",allow_google_signals:false,allow_ad_personalization_signals:false});
+  window.gtag("event","page_view",{send_to:id,page_location:page,page_referrer:referrer,page_title:"法人のお客様へ｜沿線キャリア"});
+  const script=document.createElement("script");
+  script.async=true;script.referrerPolicy="no-referrer";
+  script.src="https://www.googletagmanager.com/gtag/js?id="+id;
+  document.head.appendChild(script);
+ }
+ function save(next){
+  choice=next;
+  try{localStorage.setItem(key,next);}catch(e){}
+  banner.hidden=true;
+  if(next==="yes"){start();return;}
+  window["ga-disable-"+id]=true;
+  if(started){window.gtag("consent","update",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});}
+  // Expire analytics cookies from this site and parent domain when possible.
+  for(const name of document.cookie.split(";").map(v=>v.split("=")[0].trim())){
+   if(name==="_ga"||name.startsWith("_ga_")){
+    for(const domain of ["","; Domain="+location.hostname,"; Domain=ensen-career.jp"])document.cookie=name+"=; Max-Age=0; Path=/"+domain+"; Secure; SameSite=Lax";
+   }
+  }
+  if(started)started=false;
+ }
+ settings.addEventListener("click",()=>{banner.hidden=!banner.hidden;if(!banner.hidden)banner.querySelector("button").focus();});
+ banner.querySelectorAll("button[data-choice]").forEach(btn=>btn.addEventListener("click",()=>save(btn.dataset.choice)));
+ document.addEventListener("click",e=>{if(e.target.closest&&e.target.closest('a[href="#contact"]'))event("business_contact_click");});
+ window.ensenAnalyticsLead=function(){event("generate_lead");};
+ if(choice==="yes")start();else if(choice!=="no")banner.hidden=false;
+})();
+</script>
 <script>
 /* 法人お問い合わせフォーム｜本番受付 */
 const issueInfo = {
@@ -560,6 +634,7 @@ function confirmContact(receiptId){
  review.hidden=false;
  review.focus();
  review.scrollIntoView({block:"nearest",behavior:"smooth"});
+ try{window.ensenAnalyticsLead();}catch(e){/* analytics must never interfere with receipt */}
 }
 const contactErrors={
  CLOSED:"現在フォームの受付を停止しています。contact@ensen-career.jp へお問い合わせください。",
