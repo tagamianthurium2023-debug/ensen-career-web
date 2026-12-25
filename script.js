@@ -1,4 +1,3 @@
-
 (() => {
   "use strict";
 
@@ -34,14 +33,18 @@
         ready: false
       },
       business: {
-        path: "business/index.html",
-        ready: false
+        path: "business/",
+        ready: true
       },
       company: {
         path: "company.html",
         ready: false
       },
       contact: {
+        path: "business/#contact",
+        ready: true
+      },
+      generalContact: {
         path: "contact.html",
         ready: false
       },
@@ -354,7 +357,7 @@
             )}
 
             ${internalLink(
-              "contact",
+              "generalContact",
               "お問い合わせ"
             )}
           </div>
