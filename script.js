@@ -62,7 +62,7 @@
       },
       disclosure: {
         path: "disclosure.html",
-        ready: false
+        ready: true
       },
       diagnosis: {
         path: "diagnosis.html",
