@@ -29,9 +29,9 @@
         ready: true
       },
       forYou: {
-        path: "for-you/index.html",
-        ready: false
-      },
+  path: "for-you/index.html",
+  ready: true
+},
       business: {
         path: "business/",
         ready: true
