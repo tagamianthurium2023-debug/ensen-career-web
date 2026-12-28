@@ -58,7 +58,7 @@
       },
       cookie: {
         path: "cookie.html",
-        ready: false
+        ready: true
       },
       disclosure: {
         path: "disclosure.html",
