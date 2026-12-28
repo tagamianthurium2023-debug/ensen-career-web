@@ -50,7 +50,7 @@
       },
       terms: {
         path: "terms.html",
-        ready: false
+        ready: true
       },
       privacy: {
         path: "privacy.html",
