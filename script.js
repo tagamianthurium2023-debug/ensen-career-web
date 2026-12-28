@@ -38,7 +38,7 @@
       },
       company: {
         path: "company.html",
-        ready: false
+        ready: true
       },
       contact: {
         path: "business/#contact",
