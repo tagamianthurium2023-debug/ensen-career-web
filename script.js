@@ -36,6 +36,10 @@
         path: "business/",
         ready: true
       },
+      journal: {
+        path: "journal/",
+        ready: true
+      },
       company: {
         path: "company.html",
         ready: true
@@ -222,6 +226,8 @@
               "自己分析ラボ"
             )}
 
+            ${internalLink("journal", "沿線ジャーナル", "", false)}
+
             ${internalLink(
               "business",
               "採用企業の皆様",
@@ -341,6 +347,8 @@
 
           <div class="footer-column">
             <h3>沿線キャリアについて</h3>
+
+            ${internalLink("journal", "沿線ジャーナル")}
 
             <a href="${pageUrl("home")}#about">
               私たちの考え方
@@ -573,7 +581,7 @@
     });
 
     const desktop = window.matchMedia(
-      "(min-width: 901px)"
+      "(min-width: 1151px)"
     );
 
     desktop.addEventListener("change", event => {
@@ -741,6 +749,32 @@
      初期化
   ======================================== */
 
+  // 沿線ジャーナル：リンクの共有。外部サービスへはクリックしたときだけ移動。
+  function setupJournalShare() {
+    document.querySelectorAll("[data-cms-copy]").forEach(button => {
+      button.addEventListener("click", async () => {
+        const url = button.dataset.cmsCopy;
+        const status = button.closest(".cms-share").querySelector(".cms-share-status");
+        try {
+          await navigator.clipboard.writeText(url);
+          status.textContent = "記事のリンクをコピーしました。";
+        } catch (error) {
+          status.replaceChildren();
+          const label = document.createElement("label");
+          label.textContent = "このURLをコピーしてください。";
+          const input = document.createElement("input");
+          input.type = "url";
+          input.value = url;
+          input.readOnly = true;
+          label.appendChild(input);
+          status.appendChild(label);
+          input.focus();
+          input.select();
+        }
+      });
+    });
+  }
+
   function init() {
     renderHeader();
     renderFooter();
@@ -751,6 +785,7 @@
     setupBackToTop();
     setupCurrentPage();
     setupFaq();
+    setupJournalShare();
   }
 
   if (document.readyState === "loading") {

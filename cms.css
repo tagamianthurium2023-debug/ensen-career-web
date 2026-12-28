@@ -23,3 +23,34 @@
 .cms-article ol{list-style-type:decimal}
 .cms-article li{padding:3px 0;margin:0;line-height:1.8}
 @media(max-width:700px){.cms-board{padding:10px 14px 8px}.cms-news-row{grid-template-columns:1fr;gap:3px;padding:8px 0}.cms-news-meta{gap:9px;font-size:12px}.cms-article{font-size:16px}.cms-article p{font-size:16px;line-height:1.9}.cms-article h2{font-size:23px;line-height:1.45}.cms-article h3{font-size:19px}.cms-article blockquote{padding:11px 13px}}
+
+/* v1.3: 長文をスマホでも読みやすく。ブランドの黄色は淡いマーカーに。 */
+.cms-reading{max-width:740px;margin-inline:auto;min-width:0}
+.cms-page .cms-reading h1{font-size:clamp(29px,4vw,42px);font-weight:800;line-height:1.4;letter-spacing:-.025em;overflow-wrap:anywhere;margin:14px 0 18px}
+.cms-reading .cms-author{margin:0 0 26px}
+.cms-reading .cms-article p{margin:0 0 1.4em;line-height:1.95}
+.cms-article mark{background:#fff3bc;color:#183344;font-weight:750;padding:.05em .12em;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.cms-reading figure{margin:24px 0 32px}
+.cms-reading .cms-article-actions{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0}
+.cms-reading .cms-cta{margin:0}
+.cms-share{border-top:1px solid #dce7e8;margin-top:38px;padding-top:22px}
+.cms-share h2,.cms-related>h2{font-size:19px;line-height:1.4;letter-spacing:0;font-weight:800;margin:0 0 16px}
+.cms-share-buttons{display:flex;flex-wrap:wrap;gap:9px}
+.cms-share-buttons a,.cms-share-buttons button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;font:inherit;font-size:14px;font-weight:700;padding:10px 15px;border:1px solid #a4bdc4;border-radius:7px;background:white;color:#183344;text-decoration:none;cursor:pointer}
+.cms-share-buttons .cms-share-x{background:#222;color:white;border-color:#222}
+.cms-share-buttons .cms-share-line{background:#008138;color:white;border-color:#008138}
+.cms-share-buttons a:hover,.cms-share-buttons button:hover{filter:brightness(.92)}
+.cms-share-buttons button:disabled{opacity:.7;cursor:default}
+.cms-share-status{font-size:13px;color:#38604a;margin:12px 0 0;overflow-wrap:anywhere}
+.cms-share-status:empty{display:none}
+.cms-share-status input{display:block;width:100%;padding:8px;border:1px solid #a4bdc4;border-radius:4px;color:#183344;font:inherit}
+.cms-related{max-width:740px;margin:44px auto 0;padding-top:26px;border-top:1px solid #dce7e8}
+.cms-page .cms-related .cms-card-grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:0 0 18px;gap:12px}
+.cms-related .cms-card h2{font-size:16px;line-height:1.5}
+@media(max-width:700px){
+  .cms-page .cms-reading h1{font-size:clamp(27px,7.5vw,34px);line-height:1.42}
+  .cms-reading .cms-article p{font-size:16px;line-height:1.9}
+  .cms-reading figure{margin:20px 0 25px}
+  .cms-page .cms-related .cms-card-grid{grid-template-columns:1fr}
+  .cms-share-buttons a,.cms-share-buttons button{flex:1 1 auto}
+}
