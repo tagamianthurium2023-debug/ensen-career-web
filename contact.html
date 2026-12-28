@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>お問い合わせ｜沿線キャリア</title>
+<meta name="description" content="沿線キャリアへのお問い合わせ窓口。お仕事のご相談、法人の採用相談、その他お問い合わせはこちらから。">
+<meta name="theme-color" content="#009BBF">
+<link rel="canonical" href="https://ensen-career.jp/contact.html">
+<link rel="icon" href="./logo.png">
+<link rel="stylesheet" href="./style.css?v=1.0">
+<style>
+.company-page{--c-navy:#183344;--c-blue:#007e99;--c-cyan:#009bbf;--c-orange:#f15a22;--c-green:#087b37;--c-border:#dce5e9;color:var(--c-navy);background:#fff;line-height:1.9;overflow-wrap:anywhere}
+.company-page *{box-sizing:border-box}
+.company-page a{color:var(--c-blue)}
+.company-wrap{width:min(960px,calc(100% - 64px));margin-inline:auto}
+.company-hero{background:#edf7fa;border-top:6px solid var(--c-cyan);padding:52px 0 48px}
+.company-breadcrumb{font-size:13px;margin:0 0 28px;color:#526776}
+.company-breadcrumb a{text-decoration:underline;text-underline-offset:3px}
+.company-kicker{font-size:14px;font-weight:800;letter-spacing:.14em;color:var(--c-blue);margin:0 0 10px}
+.company-hero h1{font-size:clamp(28px,4.5vw,46px);font-weight:800;line-height:1.4;letter-spacing:-.04em;margin:0}
+.company-stripe{display:flex;width:144px;height:6px;margin-top:24px}
+.company-stripe span{flex:1}
+.company-stripe span:nth-child(1){background:#009bbf}
+.company-stripe span:nth-child(2){background:#f15a22}
+.company-stripe span:nth-child(3){background:#ffd400}
+.company-stripe span:nth-child(4){background:#3d9254}
+.company-body{padding:48px 0 72px;font-size:16px}
+.company-body p{line-height:1.95;margin:0 0 18px}
+.company-section{padding:32px 0;border-bottom:1px solid var(--c-border)}
+.company-section:first-child{padding-top:0}
+.company-section h2{font-size:clamp(21px,3vw,27px);font-weight:750;line-height:1.5;margin:0 0 22px;text-align:left;letter-spacing:-.025em}
+.company-section h2:before{content:"";display:inline-block;width:5px;height:1.05em;background:var(--c-cyan);margin-right:12px;vertical-align:-.13em}
+.company-profile{margin:0;border-top:1px solid var(--c-border)}
+.company-profile>div{display:grid;grid-template-columns:190px minmax(0,1fr);border-bottom:1px solid var(--c-border)}
+.company-profile dt,.company-profile dd{padding:17px 20px;margin:0}
+.company-profile dt{background:#f4f8fa;font-weight:700}
+.company-profile dd a{text-decoration:underline;text-underline-offset:3px}
+.company-brand{border:1px solid var(--c-border);border-left:5px solid var(--c-cyan);border-radius:6px;padding:28px;background:#f4f8fa}
+.company-brand h3{font-size:clamp(20px,2.8vw,26px);font-weight:800;line-height:1.55;margin:0 0 12px}
+.company-brand p:last-child{margin-bottom:0}
+.company-columns{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.company-card{border:2px solid var(--c-cyan);border-radius:12px;padding:24px;display:flex;flex-direction:column;align-items:flex-start}
+.company-card.business{border-color:var(--c-orange)}
+.company-card h3{font-size:20px;font-weight:750;margin:0 0 10px;line-height:1.6}
+.company-card p{margin:0 0 20px}
+.company-card a{display:block;width:100%;text-align:center;background:var(--c-blue);color:#fff;border-radius:7px;font-weight:700;padding:10px 15px;margin-top:auto;text-decoration:none;box-shadow:0 4px 0 #00556a}
+.company-card.business a{background:#dd4a13;box-shadow:0 4px 0 #a9320b}
+.company-card a:hover{opacity:.9}
+.company-home{display:inline-block;margin-top:30px;border:2px solid var(--c-blue);border-radius:7px;padding:10px 24px;font-weight:700;text-decoration:none}
+.company-home:hover{background:#edf7fa}
+.company-page a:focus-visible{outline:3px solid #d49e00;outline-offset:4px}
+@media(max-width:640px){.company-wrap{width:calc(100% - 36px)}.company-hero{padding:32px 0}.company-body{padding:32px 0 50px;font-size:15px}.company-section{padding:26px 0}.company-profile>div{grid-template-columns:1fr}.company-profile dt{padding:11px 15px}.company-profile dd{padding:13px 15px 18px}.company-columns{grid-template-columns:1fr;gap:17px}.company-card,.company-brand{padding:20px}}
+
+.contact-page .company-card{padding:26px 24px}
+.contact-page .company-card h2{font-size:clamp(20px,2.8vw,25px);margin:0 0 12px;line-height:1.55;font-weight:750}
+.contact-page .company-card h2:before{display:none}
+.contact-page .company-card.personal a{background:#087b37;box-shadow:0 4px 0 #045424}
+.contact-kicker{letter-spacing:.13em;font-weight:800;font-size:13px;color:var(--c-blue)!important;margin:0 0 9px!important}
+.contact-page .business .contact-kicker{color:#bc4219!important}
+.contact-note{font-size:14px;color:#526776;margin:16px 0 0!important;line-height:1.75!important}
+.contact-detail{background:#f4f8fa;border-left:5px solid var(--c-cyan);padding:24px 28px;border-radius:6px}
+.contact-detail .contact-number{font-size:clamp(24px,4.5vw,34px);font-weight:800;line-height:1.35;display:inline-block;font-variant-numeric:tabular-nums}
+.contact-detail a{text-underline-offset:4px}
+.contact-detail p:last-child{margin-bottom:0}
+.contact-detail .contact-mail{font-size:clamp(16px,3vw,22px);font-weight:700}
+@media(max-width:640px){.contact-detail{padding:20px}.contact-page .company-card{padding:22px}}
+</style>
+<script defer src="./script.js?v=20261228-contact"></script>
+</head>
+<body>
+<div id="siteHeader"></div>
+<main class="company-page contact-page" id="main">
+<header class="company-hero"><div class="company-wrap">
+<nav aria-label="パンくずリスト" class="company-breadcrumb"><a href="./">トップページ</a> / お問い合わせ</nav>
+<p class="company-kicker">CONTACT</p>
+<h1>お問い合わせ</h1>
+<div class="company-stripe" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+</div></header>
+<div class="company-wrap company-body">
+<section class="company-section" aria-labelledby="contact-routing">
+<h2 id="contact-routing">ご相談内容に応じた窓口</h2>
+<p>お仕事探しや採用に関するご相談など、お気軽にお問い合わせください。</p>
+<div class="company-columns">
+<article class="company-card personal">
+<p class="contact-kicker">FOR YOU</p>
+<h2>お仕事をお探しの方</h2>
+<p>転職、働き方、求人についてのご相談は公式LINEへ。まだ転職するか決まっていなくても、もちろん大丈夫です。</p>
+<a href="https://lin.ee/U4bFhFLe" target="_blank" rel="noopener noreferrer">LINEで無料相談する　→</a>
+<p class="contact-note">メッセージは24時間受付。返信までお時間をいただく場合があります。</p>
+</article>
+<article class="company-card business">
+<p class="contact-kicker">FOR BUSINESS</p>
+<h2>採用をお考えの企業様</h2>
+<p>人材紹介、求人掲載、採用支援に関するご相談は、法人専用のお問い合わせフォームをご利用ください。</p>
+<a href="./business/#contact">法人お問い合わせフォーム　→</a>
+<p class="contact-note">採用方針や募集条件が固まっていない段階でもご相談いただけます。</p>
+</article>
+</div>
+</section>
+<section class="company-section" aria-labelledby="contact-general">
+<h2 id="contact-general">その他のお問い合わせ・ご相談</h2>
+<p>サービスに関するご質問、ご意見・苦情、個人情報の取り扱いに関するお問い合わせ等は、沿線キャリアの共通窓口にて承ります。求職者の方・企業の方もご利用いただけます。</p>
+<div class="contact-detail">
+<p><strong>沿線キャリア代表番号</strong><br><a class="contact-number" href="tel:05017862409">050-1786-2409</a><br>電話受付：平日10:00～19:00</p>
+<p><strong>メールでのお問い合わせ</strong><br><a class="contact-mail" href="mailto:contact@ensen-career.jp">contact@ensen-career.jp</a></p>
+<p class="contact-note">メールはいつでもお送りいただけます。内容を確認のうえ、順次対応いたします。お問い合わせの際は、必要以上の個人情報や機密情報を記載しないようお願いいたします。</p>
+</div>
+<p style="margin-top:22px;font-size:14px">個人情報の取り扱いについては<a href="./privacy.html">プライバシーポリシー</a>をご確認ください。</p>
+</section>
+<a class="company-home" href="./">← トップページへ戻る</a>
+</div></main>
+<div id="siteFooter"></div>
+</body></html>
