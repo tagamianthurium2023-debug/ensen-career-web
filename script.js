@@ -66,7 +66,7 @@
       },
       diagnosis: {
         path: "diagnosis.html",
-        ready: false
+        ready: true
       },
       guidelines: {
         path: "guidelines.html",
