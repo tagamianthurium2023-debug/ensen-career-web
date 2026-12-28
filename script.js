@@ -70,7 +70,7 @@
       },
       guidelines: {
         path: "guidelines.html",
-        ready: false
+        ready: true
       }
     }
   };
