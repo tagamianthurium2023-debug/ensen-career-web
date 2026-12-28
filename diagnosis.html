@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自己分析診断について｜沿線キャリア</title>
+<meta name="description" content="沿線キャリア自己分析ラボの4つの無料診断、活用方法、診断結果および個人情報の取り扱いについてご案内します。">
+<meta name="theme-color" content="#009BBF">
+<link rel="canonical" href="https://ensen-career.jp/diagnosis.html">
+<link rel="icon" href="./logo.png">
+<link rel="stylesheet" href="./style.css?v=1.0">
+<style>
+.company-page{--c-navy:#183344;--c-blue:#007e99;--c-cyan:#009bbf;--c-orange:#f15a22;--c-green:#087b37;--c-border:#dce5e9;color:var(--c-navy);background:#fff;line-height:1.9;overflow-wrap:anywhere}
+.company-page *{box-sizing:border-box}
+.company-page a{color:var(--c-blue)}
+.company-wrap{width:min(960px,calc(100% - 64px));margin-inline:auto}
+.company-hero{background:#edf7fa;border-top:6px solid var(--c-cyan);padding:52px 0 48px}
+.company-breadcrumb{font-size:13px;margin:0 0 28px;color:#526776}
+.company-breadcrumb a{text-decoration:underline;text-underline-offset:3px}
+.company-kicker{font-size:14px;font-weight:800;letter-spacing:.14em;color:var(--c-blue);margin:0 0 10px}
+.company-hero h1{font-size:clamp(28px,4.5vw,46px);font-weight:800;line-height:1.4;letter-spacing:-.04em;margin:0}
+.company-stripe{display:flex;width:144px;height:6px;margin-top:24px}
+.company-stripe span{flex:1}
+.company-stripe span:nth-child(1){background:#009bbf}
+.company-stripe span:nth-child(2){background:#f15a22}
+.company-stripe span:nth-child(3){background:#ffd400}
+.company-stripe span:nth-child(4){background:#3d9254}
+.company-body{padding:48px 0 72px;font-size:16px}
+.company-body p{line-height:1.95;margin:0 0 18px}
+.company-section{padding:32px 0;border-bottom:1px solid var(--c-border)}
+.company-section:first-child{padding-top:0}
+.company-section h2{font-size:clamp(21px,3vw,27px);font-weight:750;line-height:1.5;margin:0 0 22px;text-align:left;letter-spacing:-.025em}
+.company-section h2:before{content:"";display:inline-block;width:5px;height:1.05em;background:var(--c-cyan);margin-right:12px;vertical-align:-.13em}
+.company-profile{margin:0;border-top:1px solid var(--c-border)}
+.company-profile>div{display:grid;grid-template-columns:190px minmax(0,1fr);border-bottom:1px solid var(--c-border)}
+.company-profile dt,.company-profile dd{padding:17px 20px;margin:0}
+.company-profile dt{background:#f4f8fa;font-weight:700}
+.company-profile dd a{text-decoration:underline;text-underline-offset:3px}
+.company-brand{border:1px solid var(--c-border);border-left:5px solid var(--c-cyan);border-radius:6px;padding:28px;background:#f4f8fa}
+.company-brand h3{font-size:clamp(20px,2.8vw,26px);font-weight:800;line-height:1.55;margin:0 0 12px}
+.company-brand p:last-child{margin-bottom:0}
+.company-columns{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.company-card{border:2px solid var(--c-cyan);border-radius:12px;padding:24px;display:flex;flex-direction:column;align-items:flex-start}
+.company-card.business{border-color:var(--c-orange)}
+.company-card h3{font-size:20px;font-weight:750;margin:0 0 10px;line-height:1.6}
+.company-card p{margin:0 0 20px}
+.company-card a{display:block;width:100%;text-align:center;background:var(--c-blue);color:#fff;border-radius:7px;font-weight:700;padding:10px 15px;margin-top:auto;text-decoration:none;box-shadow:0 4px 0 #00556a}
+.company-card.business a{background:#dd4a13;box-shadow:0 4px 0 #a9320b}
+.company-card a:hover{opacity:.9}
+.company-home{display:inline-block;margin-top:30px;border:2px solid var(--c-blue);border-radius:7px;padding:10px 24px;font-weight:700;text-decoration:none}
+.company-home:hover{background:#edf7fa}
+.company-page a:focus-visible{outline:3px solid #d49e00;outline-offset:4px}
+@media(max-width:640px){.company-wrap{width:calc(100% - 36px)}.company-hero{padding:32px 0}.company-body{padding:32px 0 50px;font-size:15px}.company-section{padding:26px 0}.company-profile>div{grid-template-columns:1fr}.company-profile dt{padding:11px 15px}.company-profile dd{padding:13px 15px 18px}.company-columns{grid-template-columns:1fr;gap:17px}.company-card,.company-brand{padding:20px}}
+
+.diag-intro{font-size:clamp(24px,3.4vw,34px);font-weight:800;line-height:1.5;margin:0 0 18px}
+.diag-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:22px 0}
+.diag-card{--accent:#009bbf;--dark:#006c84;--pale:#edf7fa;display:flex;flex-direction:column;border:2px solid var(--accent);border-radius:12px;padding:23px 24px;background:#fff}
+.diag-card:nth-child(2){--accent:#f15a22;--dark:#b73c13;--pale:#fff3ec}
+.diag-card:nth-child(3){--accent:#e4b900;--dark:#725a00;--pale:#fffae5}
+.diag-card:nth-child(4){--accent:#3d9254;--dark:#226c37;--pale:#edf7ef}
+.diag-card h3{font-size:22px;line-height:1.55;font-weight:750;margin:0 0 12px}
+.diag-card p{margin:0 0 16px}
+.diag-card .diag-time{font-size:14px;color:#526776;font-weight:600;margin-top:auto}
+.diag-card a{display:block;background:var(--pale);color:var(--dark);border:1px solid var(--accent);border-radius:6px;text-align:center;padding:11px 14px;font-weight:750;text-decoration:none}
+.diag-card a:hover{filter:brightness(.97)}
+.diag-btn{display:inline-block;color:#fff!important;background:#007e99;padding:12px 24px;border-radius:7px;text-decoration:none;font-weight:750;box-shadow:0 4px 0 #00556a;text-align:center}
+.diag-line{background:#087b37;box-shadow:0 4px 0 #045424}
+.diag-note{background:#f4f8fa;border-left:4px solid #009bbf;padding:21px 24px;margin:22px 0;border-radius:4px}
+.diag-note p:last-child{margin-bottom:0}
+.diag-list{list-style:disc;padding-left:1.5em;margin:0 0 18px}
+.diag-list li{padding:4px 0}
+.diag-contact{background:#edf7fa;padding:27px;border:1px solid var(--c-border);border-radius:12px;margin-top:30px}
+.diag-contact h2{margin:0 0 14px;font-size:24px;font-weight:750}
+.diag-contact .diag-btn{margin:0 10px 20px 0}
+.diag-contact p:last-child{margin-bottom:0}
+@media(max-width:640px){.diag-grid{grid-template-columns:1fr;gap:14px}.diag-card,.diag-note,.diag-contact{padding:20px}.diag-btn{display:block;width:100%}.diag-contact .diag-btn{margin-right:0}}
+</style>
+<script defer src="./script.js?v=20261228-diagnosis"></script>
+</head>
+<body>
+<div id="siteHeader"></div>
+<main class="company-page" id="main">
+<header class="company-hero">
+<div class="company-wrap"><nav aria-label="パンくずリスト" class="company-breadcrumb"><a href="./">トップページ</a> / 自己分析診断について</nav>
+<p class="company-kicker">SELF ANALYSIS</p>
+<h1>自己分析診断について</h1>
+<div class="company-stripe" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+</div></header>
+<div class="company-wrap company-body">
+<section class="company-section" aria-labelledby="diag-intro">
+<h2 id="diag-intro" class="diag-intro">仕事選びは、自分を知ることから。</h2>
+<p>沿線キャリアの自己分析ラボは、自分の強みや苦手なこと、働き方の傾向、仕事で大切にしたい価値観を整理するための独自の自己分析ツールです。</p>
+<p>すべて無料・登録不要でご利用いただけます。今すぐ就職や転職をする予定がなくても、もちろん大丈夫です。</p>
+<a class="diag-btn" href="https://test.ensen-career.jp/">自己分析ラボへ　→</a>
+</section>
+<section class="company-section" aria-labelledby="diag-tests">
+<h2 id="diag-tests">4つの自己分析診断</h2>
+<div class="diag-grid">
+<article class="diag-card"><h3>強み発見診断</h3><p>普段の考え方や行動を振り返り、自分が力を発揮しやすい場面や強みを整理します。</p><p class="diag-time">全32問・約6分</p><a href="https://test.ensen-career.jp/#test/strength">診断を始める　→</a></article>
+<article class="diag-card"><h3>苦手の傾向診断</h3><p>どのような業務や環境で負担を感じやすいかを振り返り、自分に合う働き方を考えます。</p><p class="diag-time">全24問・約5分</p><a href="https://test.ensen-career.jp/#test/difficulty">診断を始める　→</a></article>
+<article class="diag-card"><h3>働き方タイプ診断</h3><p>仕事の進め方や職場環境に関する自分の傾向を整理します。</p><p class="diag-time">全24問・約5分</p><a href="https://test.ensen-career.jp/#test/workstyle">診断を始める　→</a></article>
+<article class="diag-card"><h3>仕事の価値観診断</h3><p>仕事を通じて大切にしたいことを整理し、これからのキャリアを考えます。</p><p class="diag-time">全12問・約4分</p><a href="https://test.ensen-career.jp/#test/values">診断を始める　→</a></article>
+</div>
+<p>気になる診断だけでもご利用いただけます。診断結果はマイカルテにまとめ、自分の働き方や希望を振り返る際に活用できます。</p>
+</section>
+<section class="company-section" aria-labelledby="diag-use">
+<h2 id="diag-use">診断結果の活用について</h2>
+<p>診断結果は、ご自身の回答に基づき、自己理解やキャリア選択の参考となる情報を提供するものです。回答時の状況や考え方によって結果が変わることもあります。</p>
+<ul class="diag-list">
+<li>能力、性格、職業適性等を客観的に証明する検査ではありません。</li>
+<li>医学的・臨床心理学的な診断や、病気・障害の有無を判定するものではありません。</li>
+<li>特定の職業への適性、就職・採用、就業後の成果等を保証するものではありません。</li>
+<li>診断結果のみを根拠に職業選択や採用の可否を判断することは推奨していません。</li>
+</ul>
+<div class="diag-note"><p><strong>結果だけで、あなたの可能性を決めつけません。</strong></p><p>沿線キャリアでは、診断結果だけでなく、これまでの経験、将来なりたい自分、希望する暮らしや働き方を一緒に整理します。診断を受けなくてもキャリア相談や職業紹介をご利用いただけます。</p></div>
+</section>
+<section class="company-section" aria-labelledby="diag-data">
+<h2 id="diag-data">診断結果・個人情報の取り扱い</h2>
+<p>自己分析ラボの診断結果やマイカルテへの入力内容は、ご利用のブラウザに保存されます。これらの内容が運営者に自動送信される仕組みはありません。</p>
+<p>別の端末・ブラウザでは保存内容が引き継がれない場合があります。また、ブラウザのサイトデータを削除すると、保存内容が消えることがあります。共有端末をご利用の際はご注意ください。</p>
+<p>LINEで相談する場合も、ご自身で共有する内容を確認し、トーク画面へ貼り付けて送信する形式です。診断結果を共有するかどうかは任意で、共有せずに相談することもできます。</p>
+<p>当社に提供された個人情報については、<a href="./privacy.html">プライバシーポリシー</a>に従って取り扱います。サイトの利用に関する情報については<a href="./cookie.html">Cookie等の取り扱い</a>もご確認ください。</p>
+</section>
+<section class="diag-contact" aria-labelledby="diag-next">
+<h2 id="diag-next">診断して終わり、でも大丈夫。</h2>
+<p>もう少し自分に合う仕事を考えてみたい方は、LINEで無料相談もできます。転職を決めていなくても、お気軽にご利用ください。</p>
+<a class="diag-btn" href="https://test.ensen-career.jp/#tests">無料で診断する　→</a>
+<a class="diag-btn diag-line" href="https://lin.ee/U4bFhFLe" target="_blank" rel="noopener noreferrer">LINEで無料相談する　→</a>
+<p style="font-size:14px">運営：合同会社アンスリウム<br>沿線キャリア代表：<a href="tel:05017862409">050-1786-2409</a><br>MAIL：<a href="mailto:contact@ensen-career.jp">contact@ensen-career.jp</a></p>
+</section>
+<a class="company-home" href="./">← トップページへ戻る</a>
+</div></main>
+<div id="siteFooter"></div>
+</body></html>
