@@ -46,7 +46,7 @@
       },
       generalContact: {
         path: "contact.html",
-        ready: false
+        ready: true
       },
       terms: {
         path: "terms.html",
