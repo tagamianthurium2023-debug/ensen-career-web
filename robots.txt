@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ensen-career.jp/cms-data/sitemap.xml

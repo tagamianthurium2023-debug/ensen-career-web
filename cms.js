@@ -1,0 +1,23 @@
+(()=>{'use strict';
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e};
+const $=id=>document.getElementById(id);
+const url=s=>{try{const u=new URL(s,location.origin);return (u.protocol==='https:'||u.origin===location.origin)?u.href:''}catch{return ''}};
+const link=(text,href)=>{const a=el('a',text);a.href=url(href)||'#';return a};
+const notice=n=>{const row=el('div',null,'cms-news-row');row.append(el('span',n.date+'　'+n.category,'cms-meta'));if(n.body){const d=el('details');d.append(el('summary',n.title),el('p',n.body));if(n.author)d.append(el('p',n.author,'cms-author'));if(n.url&&url(n.url))d.append(link('関連ページ →',n.url));row.append(d)}else row.append(n.url&&url(n.url)?link(n.title+' ↗',n.url):el('span',n.title));return row};
+const article=a=>{const card=el('article',null,'cms-card'),l=link('',a.url),info=el('div');if(a.image&&url(a.image)){const img=el('img');img.src=url(a.image);img.alt='';img.loading='lazy';l.append(img)}info.append(el('p',a.category+'　'+a.date,'cms-meta'),el('h3',a.title));l.append(info);card.append(l);return card};
+fetch('/cms-data/home.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{if(data.notices?.length){$('cmsNewsRows').replaceChildren(...data.notices.slice(0,3).map(notice));$('cmsBoard').hidden=false}if(data.articles?.length){$('cmsArticleRows').replaceChildren(...data.articles.slice(0,3).map(article));$('cmsJournal').hidden=false}}).catch(()=>{});
+let installPrompt=null;const help=$('cmsHelp'),install=$('cmsInstall'),push=$('cmsPush'),off=$('cmsPushOff'),test=$('cmsTestId');
+if(!install)return;const standalone=()=>matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+if(standalone())install.hidden=true;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;install.hidden=false});
+window.addEventListener('appinstalled',()=>{install.hidden=true;help.textContent='ホーム画面に追加しました。'});
+install.onclick=async()=>{if(installPrompt){await installPrompt.prompt();installPrompt=null;return}help.textContent=/iPhone|iPad|iPod/.test(navigator.userAgent)?'Safariの共有ボタン →「ホーム画面に追加」を選択してください。':'ブラウザのメニューから「ホーム画面に追加」または「アプリをインストール」を選択してください。対応していない場合はブックマークでも利用できます。'};
+if('serviceWorker'in navigator)navigator.serviceWorker.register('/pwa-sw.js').catch(()=>{});
+let appId='',sdkReady=null;
+fetch('/cms-data/push-config.json',{cache:'no-store'}).then(r=>r.json()).then(c=>{if(c.appId){appId=c.appId;push.hidden=false;off.hidden=false;test.hidden=new URLSearchParams(location.search).get("push-test")!=="1"}}).catch(()=>{});
+function sdk(){if(sdkReady)return sdkReady;sdkReady=new Promise((resolve,reject)=>{window.OneSignalDeferred=window.OneSignalDeferred||[];window.OneSignalDeferred.push(async OS=>{try{await OS.init({appId,serviceWorkerPath:'push/OneSignalSDKWorker.js',serviceWorkerParam:{scope:'/push/'},notifyButton:{enable:false}});resolve(OS)}catch(e){reject(e)}});const s=document.createElement('script');s.src='https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js';s.async=true;s.onerror=reject;document.head.append(s);setTimeout(()=>reject(Error('読み込みに時間がかかっています。')),15000)});return sdkReady}
+const pushAction=async(fn)=>{try{if(/iPhone|iPad|iPod/.test(navigator.userAgent)&&!standalone()){help.textContent='iPhone・iPadではホーム画面に追加して、そのアイコンから開いてください。';return}const os=await sdk();await fn(os)}catch(e){help.textContent='通知を設定できませんでした。ブラウザの設定をご確認ください。';sdkReady=null}};
+push.onclick=()=>{help.textContent='通知は月1〜2回程度。不要になったらいつでも停止できます。';if(confirm('沿線キャリアからのお知らせを受け取りますか？'))pushAction(async os=>{await os.User.PushSubscription.optIn();help.textContent=os.User.PushSubscription.optedIn?'通知を受け取る設定になりました。':'通知が許可されていない場合はブラウザの設定をご確認ください。'})};
+off.onclick=()=>pushAction(async os=>{await os.User.PushSubscription.optOut();help.textContent='この端末の通知を停止しました。'});
+test.onclick=()=>pushAction(async os=>{const id=os.User.PushSubscription.id;help.textContent=id?'端末ID：'+id:'まだこの端末の通知登録がありません。';});
+})();
