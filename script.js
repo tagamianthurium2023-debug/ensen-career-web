@@ -54,7 +54,7 @@
       },
       privacy: {
         path: "privacy.html",
-        ready: false
+                ready: true
       },
       cookie: {
         path: "cookie.html",
