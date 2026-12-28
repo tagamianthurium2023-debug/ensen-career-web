@@ -1,5 +1,11 @@
 
 <!DOCTYPE html>
+<!--
+  ここまで見に来てくれたんですね！
+  少しずつ、より良いサービスにしていきます。
+  by Ayami Suzuki
+  代表社員 / 合同会社アンスリウム
+-->
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
@@ -19,17 +25,19 @@
   <meta property="og:title" content="沿線キャリア｜仕事も、暮らしも、ちょうどよく。">
   <meta property="og:description" content="いつもの街で、これからの働き方を。求人検索・自己分析・キャリア相談を通じて、自分らしい働き方を見つけませんか。">
   <meta property="og:url" content="https://ensen-career.jp/">
-  <meta property="og:image" content="https://ensen-career.jp/hero.png">
+  <meta property="og:image" content="https://ensen-career.jp/hero-tozai.png">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link rel="stylesheet" href="./style.css?v=1.0">
+  <link rel="stylesheet" href="./style.css?v=1.1">
   <script src="./script.js?v=1.0" defer></script>
+<link rel="stylesheet" href="./brand-v11.css?v=1.1">
+<script defer src="./brand-v11.js?v=1.1"></script>
 </head>
 
-<body data-mobile-cta="personal">
+<body data-brand-page="home" data-mobile-cta="personal">
 
   <div id="siteHeader"></div>
 
@@ -103,7 +111,7 @@
         <div class="hero-visual">
 
           <img
-            src="./hero.png"
+            src="./hero-tozai.png"
             alt="仕事と暮らしがつながる、東京の街並み"
             class="hero-image"
             width="1000"
@@ -983,7 +991,12 @@
 
         </div>
 
-      </div>
+      <p class="brand-time-message" data-brand-time>時間を気にせず、いつでもLINEでご相談ください。</p><div class="brand-consult" data-brand-consult>
+<h3>今、どんな気持ちですか？</h3>
+<p>相談したい内容を選ぶと、LINEで送れる文章を用意します。</p>
+<fieldset><legend>相談内容を選ぶ</legend><div class="brand-choice-grid"><label class="brand-choice"><input type="radio" name="brand-intent" value="今すぐ転職したい"><span>今すぐ転職したい</span></label><label class="brand-choice"><input type="radio" name="brand-intent" value="いい仕事があれば転職したい"><span>いい仕事があれば転職したい</span></label><label class="brand-choice"><input type="radio" name="brand-intent" value="自分に合う仕事がわからない"><span>自分に合う仕事がわからない</span></label><label class="brand-choice"><input type="radio" name="brand-intent" value="まずは話を聞いてほしい"><span>まずは話を聞いてほしい</span></label></div></fieldset>
+<div data-brand-panel hidden><label for="brand-message">相談メッセージ（編集できます）</label><textarea id="brand-message" data-brand-message rows="3"></textarea><div class="brand-actions"><button type="button" class="brand-action" data-brand-copy>文章をコピー</button><a class="brand-action" href="https://lin.ee/U4bFhFLe" target="_blank" rel="noopener noreferrer">LINEを開く →</a></div><p class="brand-status" role="status" data-brand-status></p></div>
+</div></div>
 
     </section>
 

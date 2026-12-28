@@ -1,0 +1,69 @@
+
+/* 沿線キャリア v1.1 ｜ ここから共通のブランド調整。
+   ロゴの画像はそのまま。表示サイズと色、動きだけを調整。 */
+:root {
+  --brand-cyan:#009BBF; --brand-orange:#F15A22; --brand-yellow:#FFD400;
+  --brand-green:#3D9254; --brand-ink:#183344;
+  --season-rail:linear-gradient(90deg,#F15A22 0 20%,#FFD400 20% 36%,#009BBF 36% 80%,#3D9254 80%);
+}
+html[data-season="new-year"] {--season-rail:linear-gradient(90deg,#F15A22 0 22%,#FFD400 22% 44%,#009BBF 44% 82%,#3D9254 82%)}
+html[data-season="spring"] {--season-rail:linear-gradient(90deg,#F15A22 0 15%,#F2A6C2 15% 32%,#FFD400 32% 42%,#009BBF 42% 80%,#3D9254 80%)}
+html[data-season="summer"] {--season-rail:linear-gradient(90deg,#F15A22 0 15%,#FFD400 15% 35%,#009BBF 35% 85%,#3D9254 85%)}
+html[data-season="autumn"] {--season-rail:linear-gradient(90deg,#F15A22 0 35%,#FFD400 35% 52%,#009BBF 52% 85%,#3D9254 85%)}
+html[data-season="winter"] {--season-rail:linear-gradient(90deg,#F15A22 0 24%,#FFD400 24% 35%,#009BBF 35% 65%,#3D9254 65%)}
+body[data-brand-page] .hero {border-bottom:4px solid transparent;border-image:var(--season-rail) 1}
+body[data-brand-page] h2 {font-weight:800}
+body[data-brand-page] h3,body[data-brand-page] h4 {font-weight:700}
+::selection {background:#FFF0A0;color:#183344}
+.brand-time-message {margin:14px 0 16px;font-size:14px;line-height:1.8;font-weight:500;text-align:inherit}
+.brand-consult {box-sizing:border-box;max-width:720px;margin:28px auto 0;padding:24px;text-align:left;background:#fff;color:#183344;border:2px solid #009BBF;border-top:6px solid #FFD400;border-radius:10px;box-shadow:5px 5px 0 #009bbf24}
+.brand-consult h3 {margin:0 0 8px;font-size:20px;line-height:1.45;color:#183344}
+.brand-consult p {color:#526776!important;margin:0 0 14px!important;font-size:14px}
+.brand-consult fieldset {margin:0;padding:0;border:0;min-width:0}
+.brand-consult legend {padding:0;margin:0 0 12px;font-weight:700;font-size:14px}
+.brand-choice-grid {display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.brand-choice {display:flex;gap:9px;align-items:center;min-height:48px;padding:9px 12px;border:1px solid #DCE6EB;border-radius:6px;color:#183344;font-size:14px;line-height:1.5;cursor:pointer}
+.brand-choice:has(input:checked) {border-color:#007d9d;background:#EAF7FC;box-shadow:inset 3px 0 #009BBF}
+.brand-choice input {accent-color:#007d9d;flex-shrink:0;margin:0}
+.brand-consult textarea {box-sizing:border-box;width:100%;min-height:85px;margin:12px 0 8px;padding:10px;border:1px solid #A9C9D2;border-radius:6px;color:#183344;background:white;resize:vertical;font:inherit;font-size:14px;line-height:1.6}
+.brand-consult .brand-actions {display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.brand-consult .brand-action {display:inline-flex;justify-content:center;align-items:center;min-height:46px;padding:10px 16px;border:1px solid #007d9d;border-radius:6px;background:#fff;color:#007d9d;font:inherit;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer}
+.brand-consult a.brand-action {background:#00833D;border-color:#00833D;color:white;box-shadow:0 3px 0 #045424}
+.brand-consult .brand-status {margin:10px 0 0!important;min-height:0;color:#226c37!important}
+.brand-consult .brand-status:empty {display:none}
+.brand-consult [hidden] {display:none!important}
+@media (max-width:600px) {
+  .brand-choice-grid {grid-template-columns:1fr}
+  .brand-consult {padding:18px;margin-top:22px}
+  .brand-consult .brand-action {flex:1 1 130px}
+}
+@media (hover:hover) and (pointer:fine) {
+  .brand-choice:hover {border-color:#009BBF;background:#F3FAFC}
+  .brand-consult .brand-action:hover {filter:brightness(.95)}
+}
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after {scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+
+/* 総合サイトの共通ヘッダー、下層ページのロゴサイズ */
+.site-header .brand img {width:154px;height:80px;max-height:80px;object-fit:contain}
+.site-header .header-inner {min-height:92px;gap:18px}
+.site-header .header-nav {gap:22px}
+.site-header .header-nav>a:not(.btn) {font-weight:700}
+body[data-brand-page="home"] .flow-card {border-top:5px solid #009BBF;border-radius:8px}
+body[data-brand-page="home"] .flow-card:nth-child(2){border-top-color:#F15A22}
+body[data-brand-page="home"] .flow-card:nth-child(3){border-top-color:#FFD400}
+body[data-brand-page="home"] .flow-card:nth-child(4){border-top-color:#3D9254}
+body[data-brand-page="home"] .step-label {border:2px solid currentColor;border-radius:20px;padding:2px 10px}
+body[data-brand-page="for-you"] .hero h1 em,body[data-brand-page="business"] .hero h1 em {background:linear-gradient(transparent 83%,#FFD400 83%,#FFD400 96%,transparent 96%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
+body[data-brand-page="for-you"] .header .logo {width:96px;height:74px}
+body[data-brand-page="business"] .header-inner .brand img {width:96px;height:74px}
+body[data-brand-page="for-you"] .feature:nth-child(2) {background:#FFF8D9;border-top-color:#FFD400}
+body[data-brand-page="for-you"] .tool-card:first-child {border-top:5px solid #009BBF;background:#F3FAFC}
+body[data-brand-page="for-you"] .tool-card:nth-child(2) {border-top:5px solid #F15A22;background:#FFF4E9}
+body[data-brand-page="for-you"] .brand-consult .brand-action {min-width:0}
+body[data-brand-page="business"] .finder-panel {border-top:5px solid #F15A22}
+body[data-brand-page="business"] .feature:nth-child(2){border-top-color:#FFD400}
+@media(max-width:1050px){.site-header .header-nav{gap:14px}.site-header .brand img{width:122px;height:75px}}
+@media(max-width:780px){body[data-brand-page="for-you"] .header .logo,body[data-brand-page="business"] .header-inner .brand img{width:78px;height:60px}}
+@media(max-width:600px){.site-header .brand img{width:105px;height:59px;max-height:59px}.site-header .header-inner{min-height:70px;gap:10px}.site-header .header-nav{max-height:calc(100dvh - 70px)}}
